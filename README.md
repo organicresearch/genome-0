@@ -1,10 +1,25 @@
-# Genome-0
+<h1 align="center">🧬 Genome-0</h1>
+
+<p align="center"><strong>Recover a classifier’s activation function from its weights</strong></p>
+
+<p align="center">
+  <a href="https://organicresearch.dev/#genome-0">Organic Research</a> ·
+  <a href="#run-genome-0">Quickstart</a> ·
+  <a href="docs/model.md">Model Guide</a> ·
+  <a href="benchmarks/README.md">Benchmarks &amp; Data</a>
+</p>
+
+<p align="center">
+  <a href="https://huggingface.co/organicresearch/genome-0"><img src="https://img.shields.io/badge/Hugging%20Face-Genome--0-FFD21E?logo=huggingface&amp;logoColor=FFD21E" alt="Genome-0 on Hugging Face"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache%202.0-2E7D32" alt="Apache 2.0 license"></a>
+  <a href="#run-genome-0"><img src="https://img.shields.io/badge/Python-3.12-3776AB?logo=python&amp;logoColor=white" alt="Quickstart with Python 3.12"></a>
+</p>
+
+---
 
 You have every weight and bias of an image classifier, but the code that built it is gone. Did the hidden layers use ReLU or GELU? Load the same weights with the wrong activation and the classifier can give different answers on the same images.
 
 Genome-0 predicts that missing function. It reads the weights of a small convolutional network (CNN3) and picks **GELU, ReLU, sigmoid or tanh**. It never runs the classifier or sees an image. On ten new CIFAR-100 tasks, it identified the activation in **173 of 200 classifiers**.
-
-[Organic Research](https://organicresearch.dev/#genome-0) · [How the model works](docs/model.md) · [Benchmarks and data](benchmarks/README.md)
 
 ## Run Genome-0
 
