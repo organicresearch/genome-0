@@ -1,0 +1,3 @@
+# Exact-kernel sensitivity check
+
+Written after the planned comparisons were available. No effect on reader rankings, primary predictions or decision criteria. We have time for an additional CPU-only check of whether the random Fourier approximation masks a stronger simple baseline. Use the same training rows, robust normalization, fixed C=1, gamma=1/d and multiclass LIBSVM settings for all shapes. Include the 70 and 236 features plus the 80 and 160 prior-inspired features. Check both fitting sizes. Retain repeated predictions on the smaller cohort as a platform agreement check. No tuning, no changed reader and no paid computing. Record the results even if a stronger baseline emerges.

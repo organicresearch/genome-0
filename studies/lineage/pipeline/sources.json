@@ -1,0 +1,73 @@
+{
+ "cifar-large": {
+  "chunk": 134217728,
+  "entries": 334085,
+  "kind": "rand",
+  "license": "CC-BY-4.0",
+  "md5": "e46c7485578179540b377119a162f2f7",
+  "sha256": "a3e56c41d3d6870f2bd3f2bb807c4eda30db123c3fc4cac1e144f986ea4da077",
+  "size": 5529638730,
+  "source": "https://doi.org/10.5281/zenodo.6620869",
+  "url": "https://zenodo.org/records/6620869/files/cifar_large_hyp_rand.zip?download=1"
+ },
+ "cifar-small": {
+  "chunk": 134217728,
+  "doi": "10.5281/zenodo.6620869",
+  "kind": "cifar-small",
+  "license": "cc-by-4.0",
+  "md5": "1b8478b7884e7956cb19d34c4500ed35",
+  "sha256": "e2c1d62b11d733d81346db62486024b6a500042af2716a687f390c8ee8126914",
+  "size": 1950112521,
+  "url": "https://zenodo.org/records/6620869/files/cifar_small_hyp_rand.zip?download=1"
+ },
+ "usps": {
+  "chunk": 134217728,
+  "doi": "10.5281/zenodo.6633627",
+  "kind": "usps",
+  "license": "cc-by-4.0",
+  "md5": "c893b36a180edaeb727f9baeb8800153",
+  "sha256": "8241445f6e91d6d3f49f4364dd68a0ad59c54df509c845c2e8b352a7bb0f5ed9",
+  "size": 5497823036,
+  "url": "https://zenodo.org/records/6633627/files/usps_hyp_rand.zip?download=1"
+ },
+ "mnist": {
+  "chunk": 134217728,
+  "doi": "10.5281/zenodo.6632087",
+  "kind": "mnist",
+  "license": "cc-by-4.0",
+  "md5": "14d877309da28c9d13ffe70783277d0f",
+  "sha256": "d2543da75e558750ea1659fd972869518cb2131e5e933ab9c0200720c226b543",
+  "size": 5455868069,
+  "url": "https://zenodo.org/records/6632087/files/mnist_hyp_rand.zip?download=1"
+ },
+ "stl-small": {
+  "chunk": 134217728,
+  "doi": "10.5281/zenodo.6631784",
+  "kind": "stl-small",
+  "license": "cc-by-4.0",
+  "md5": "bb4db0f5f4d278fbcc2f0194a7e3de3b",
+  "sha256": "5fd2dd0f245789b55a482811ea3b05b316a3fa354936cc2af28b2d188f392de4",
+  "size": 3615634789,
+  "url": "https://zenodo.org/records/6631784/files/stl_small_hyp_rand.zip?download=1"
+ },
+ "stl-large": {
+  "chunk": 134217728,
+  "doi": "10.5281/zenodo.6631784",
+  "kind": "stl-large",
+  "license": "cc-by-4.0",
+  "md5": "d1ef25b010564ea1ec2436d277e34993",
+  "sha256": "31b25bdf032a231290d2401767ab67a70c259e06f62152e43d398dcdf6f975b0",
+  "size": 11108037179,
+  "url": "https://zenodo.org/records/6631784/files/stl_large_hyp_rand.zip?download=1"
+ },
+ "fashion": {
+  "chunk": 134217728,
+  "doi": "10.5281/zenodo.6632105",
+  "kind": "fashion",
+  "license": "cc-by-4.0",
+  "md5": "728b604243026bdc1ae49e1669aaba69",
+  "sha256": "d10047ea2c6d0ec57924f742b2d34e464dbdf18786d9a98b24b17eaaed1b6b13",
+  "size": 5511850546,
+  "url": "https://zenodo.org/records/6632105/files/fmnist_hyp_rand.zip?download=1"
+ }
+}

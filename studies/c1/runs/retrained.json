@@ -1,0 +1,173 @@
+{
+ "dev": {
+  "cpu": "x86_64",
+  "gpu": "NVIDIA H100 80GB HBM3",
+  "torch": "2.10.0+cu128",
+  "cudnn": 91002,
+  "cuda": "12.8",
+  "n": 240,
+  "sec": 33.632564844,
+  "old": "894210dca3104a470914e9191f9ac7e46e7f54e4d9561ea1448f2d9b14cc918c",
+  "new": "894210dca3104a470914e9191f9ac7e46e7f54e4d9561ea1448f2d9b14cc918c",
+  "equal_rows": {
+   "stats": 240,
+   "hits": 240,
+   "dominant": 240,
+   "loss": 240,
+   "preact": 240,
+   "flat15": 240,
+   "hash15": 240,
+   "sorted15": 240,
+   "masks15": 240,
+   "order15": 240,
+   "initial": 240,
+   "initial_sorted": 240,
+   "q": 240,
+   "a": 240
+  },
+  "max_abs_error": {
+   "stats": 0.0,
+   "loss": 0.0,
+   "preact": 0.0,
+   "flat15": 0.0
+  }
+ },
+ "base0": {
+  "cpu": "x86_64",
+  "gpu": "NVIDIA H100 80GB HBM3",
+  "torch": "2.10.0+cu128",
+  "cudnn": 91002,
+  "cuda": "12.8",
+  "n": 300,
+  "sec": 63.274039694,
+  "old": "9f5bb4b59789023e80e09f0349332c5bd38674963f61fe7ab27d69f727b6f133",
+  "new": "9f5bb4b59789023e80e09f0349332c5bd38674963f61fe7ab27d69f727b6f133",
+  "equal_rows": {
+   "stats": 300,
+   "hits": 300,
+   "dominant": 300,
+   "loss": 300,
+   "preact": 300,
+   "flat15": 300,
+   "flat30": 300,
+   "hash15": 300,
+   "sorted15": 300,
+   "masks15": 300,
+   "order15": 300,
+   "hash30": 300,
+   "sorted30": 300,
+   "masks30": 300,
+   "order30": 300,
+   "initial": 300,
+   "initial_sorted": 300,
+   "q": 300,
+   "a": 300
+  },
+  "max_abs_error": {
+   "stats": 0.0,
+   "loss": 0.0,
+   "preact": 0.0,
+   "flat15": 0.0,
+   "flat30": 0.0
+  }
+ },
+ "base1": {
+  "cpu": "x86_64",
+  "gpu": "NVIDIA H100 80GB HBM3",
+  "torch": "2.10.0+cu128",
+  "cudnn": 91002,
+  "cuda": "12.8",
+  "n": 288,
+  "sec": 30.74189343100001,
+  "old": "71def2998594cb2aa3d4ad2b463de0542b1b171593b32277dcd34d13e5b9010e",
+  "new": "71def2998594cb2aa3d4ad2b463de0542b1b171593b32277dcd34d13e5b9010e",
+  "equal_rows": {
+   "stats": 288,
+   "hits": 288,
+   "dominant": 288,
+   "loss": 288,
+   "preact": 288,
+   "flat15": 288,
+   "hash15": 288,
+   "sorted15": 288,
+   "masks15": 288,
+   "order15": 288,
+   "initial": 288,
+   "initial_sorted": 288,
+   "q": 288,
+   "a": 288
+  },
+  "max_abs_error": {
+   "stats": 0.0,
+   "loss": 0.0,
+   "preact": 0.0,
+   "flat15": 0.0
+  }
+ },
+ "base2": {
+  "cpu": "x86_64",
+  "gpu": "NVIDIA H100 80GB HBM3",
+  "torch": "2.10.0+cu128",
+  "cudnn": 91002,
+  "cuda": "12.8",
+  "n": 288,
+  "sec": 28.633160395999994,
+  "old": "5a9cd42f07361dfde5f38c169af7e97a770ff0fefea289b760c910d30c2e1002",
+  "new": "5a9cd42f07361dfde5f38c169af7e97a770ff0fefea289b760c910d30c2e1002",
+  "equal_rows": {
+   "stats": 288,
+   "hits": 288,
+   "dominant": 288,
+   "loss": 288,
+   "preact": 288,
+   "flat15": 288,
+   "hash15": 288,
+   "sorted15": 288,
+   "masks15": 288,
+   "order15": 288,
+   "initial": 288,
+   "initial_sorted": 288,
+   "q": 288,
+   "a": 288
+  },
+  "max_abs_error": {
+   "stats": 0.0,
+   "loss": 0.0,
+   "preact": 0.0,
+   "flat15": 0.0
+  }
+ },
+ "base3": {
+  "cpu": "x86_64",
+  "gpu": "NVIDIA H100 80GB HBM3",
+  "torch": "2.10.0+cu128",
+  "cudnn": 91002,
+  "cuda": "12.8",
+  "n": 284,
+  "sec": 29.239963232000008,
+  "old": "6d2e9f47441041a6c29b8503af2c4489947ba957f88cf5c068a446bd320fbb9e",
+  "new": "6d2e9f47441041a6c29b8503af2c4489947ba957f88cf5c068a446bd320fbb9e",
+  "equal_rows": {
+   "stats": 284,
+   "hits": 284,
+   "dominant": 284,
+   "loss": 284,
+   "preact": 284,
+   "flat15": 284,
+   "hash15": 284,
+   "sorted15": 284,
+   "masks15": 284,
+   "order15": 284,
+   "initial": 284,
+   "initial_sorted": 284,
+   "q": 284,
+   "a": 284
+  },
+  "max_abs_error": {
+   "stats": 0.0,
+   "loss": 0.0,
+   "preact": 0.0,
+   "flat15": 0.0
+  }
+ }
+}

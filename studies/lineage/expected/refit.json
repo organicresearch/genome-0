@@ -1,0 +1,33 @@
+{
+  "sha256": "1f52653b06650d5d836277c3941c5895b989fea77aa901a5cce9af8420e55c01",
+  "release": "8cef6bd898581b6036d77f6ecbf17d3ffb8999a1b3b018e040026e3d8cfa58d6",
+  "max_abs_norm": {
+    "mu": 6.175615574477433e-16,
+    "sd": 2.220446049250313e-16,
+    "mad": 2.220446049250313e-16,
+    "center": 2.220446049250313e-16
+  },
+  "tree_identical": {
+    "tree.cut": false,
+    "tree.idx": false,
+    "tree.roots": false,
+    "tree.prob": false,
+    "tree.feat": false
+  },
+  "cifar100": {
+    "n": 200,
+    "release": 173,
+    "cpu": 175,
+    "changed": 12
+  },
+  "cifar10": {
+    "n": 200,
+    "release": 162,
+    "cpu": 162,
+    "changed": 5
+  },
+  "earlier_cpu": {
+    "changed": 0,
+    "max_abs": 2.388861330970826e-09
+  }
+}

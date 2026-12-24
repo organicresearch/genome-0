@@ -1,0 +1,27 @@
+{
+ "n": 19850,
+ "d": 160,
+ "n_support": [
+  1215,
+  1433,
+  704,
+  430
+ ],
+ "fit_s": 2.325574291000521,
+ "latency_s": 0.3740935419991729,
+ "system": {
+  "platform": "macOS-27.0-arm64-arm-64bit",
+  "python": "3.12.13",
+  "torch": "2.10.0",
+  "numpy": "2.5.5",
+  "sklearn": "1.8.0",
+  "threads": 1,
+  "peak_process_MiB": 734.453125
+ },
+ "bytes": 4948112,
+ "train": "fb2559505855d3e887e36a38c1f0c7fd423416cd0a5f916d492d19afab91905e",
+ "test": "16652a8ea0925b6f0ff05987df19c908df91461eefee1c6f71bc7855ee9b5e1c",
+ "labels": "d0a8f1907ae7dbbfbf9344f0ffb97b29999426c2be72b657e9b3f4c3ee4dd858",
+ "equal": null,
+ "sha": "ce90dd3c2d16ad6d803459ed27cff67ecb48790266db30e2fd09688916fa17bd"
+}

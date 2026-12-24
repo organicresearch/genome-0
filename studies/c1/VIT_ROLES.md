@@ -1,0 +1,5 @@
+# G0-T representation check
+
+Retrospective. The forest using all roles scored higher than the five-pair view on the new task split. The labels and hypotheses below are fixed before fitting these additional probes. The goal is to measure where the predictive signal resides, avoiding a simple comparison of 252 against 70 features.
+
+Use the existing G0-T fits only. Retain the final readout pair and vary which one of the four pairs per block is exposed. Each model has exactly 70 statistics. Compare QKV, attention output, first feed-forward map, and second feed-forward map. Also compare the last pair alone and the four maps in each case without the last pair, giving 56 inputs. Use the same task-held-out data, same-condition, same five ExtraTrees seeds and same per-task stratified bootstrap. Measure the paired difference relative to the first feed-forward map within dimension. Treat every interval as descriptive. A successful diagnostic does not establish why the information exists or that a specific tensor causes a change in behavior. No further training of image networks.

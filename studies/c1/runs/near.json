@@ -1,0 +1,60 @@
+{
+ "settings": {
+  "sources": {
+   "cifar-large": "718838536aa6b7aa1e79a84bf90c10890657767e66471bfceaa590f369a6de68",
+   "stl-large": "d7392da860b3918c180c7b2c4df3d1642860e01e92cf1e814e4813c52bc70cdc"
+  },
+  "target": {
+   "development": "3f0227e39fed63b16e9d43136786cc486cf176204af4a42793d830e56e98f8e1",
+   "evaluation": "7d9e32dae9f49e02f1a1d0e016a25b270b1a3aeba4488cfff7503b4de5a930bf"
+  }
+ },
+ "time": 20.299436228,
+ "results": {
+  "development-vs-evaluation": {
+   "pairs": 278400,
+   "maximum": 0.3821219750764408,
+   "thresholds": [
+    0.9,
+    0.99,
+    0.995
+   ],
+   "n": [
+    0,
+    0,
+    0
+   ],
+   "median_nearest": 0.04680501823442086
+  },
+  "cifar-large": {
+   "pairs": 27790000,
+   "maximum": 0.5134429393538016,
+   "thresholds": [
+    0.9,
+    0.99,
+    0.995
+   ],
+   "n": [
+    0,
+    0,
+    0
+   ],
+   "median_nearest": 0.0680145414045476
+  },
+  "stl-large": {
+   "pairs": 19380200,
+   "maximum": 0.5495090994896072,
+   "thresholds": [
+    0.9,
+    0.99,
+    0.995
+   ],
+   "n": [
+    0,
+    0,
+    0
+   ],
+   "median_nearest": 0.06628359204344658
+  }
+ }
+}

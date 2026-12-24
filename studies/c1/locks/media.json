@@ -1,0 +1,32 @@
+{
+ "cifar": {
+  "domain": "cifar",
+  "unique": 46400,
+  "duplicates": 15,
+  "images": "8f7599ff0845bd25504ab99226d64217734d8425d25cebb5307fc303f901c256",
+  "source": {
+   "url": "https://cave.cs.toronto.edu/kriz/cifar-100-binary.tar.gz",
+   "sha256": "58a81ae192c23a4be8b1804d68e518ed807d710a4eb253b1f2a199162a40d8ec",
+   "indices": "global original split row"
+  },
+  "manifest": "bace79f54d8841cf0165e4c4a55dcb33657b0929630cf6e5fe21585fe6244613",
+  "archive": "3e9e6e17a6d575d16680448e1a2ce6507a345b808ce2c19b74076a7bb42d00ce",
+  "bytes": 130684739
+ },
+ "tiny": {
+  "domain": "tiny",
+  "unique": 92800,
+  "duplicates": 22,
+  "images": "b69672bb9edffa78b3de4505e9ac77e01fc4e268d226c048065d87b5bf222835",
+  "source": {
+   "url": "https://cs231n.stanford.edu/tiny-imagenet-200.zip",
+   "sha256": "6198c8ae015e2b3e007c7841da39ec069199b9aa3bfa943a462022fe5e43c821",
+   "train": "integer suffix",
+   "assess": "lexical validation filename index per class"
+  },
+  "manifest": "ebd239c6ffac299a6e506f389b8448d02425d34bff5f39c8343565ed2ed66824",
+  "archive": "635382dd8d11dda0f7e919c476f5bc99cdc2cad4f488f9fb76e741c56caff2c8",
+  "bytes": 268831365
+ },
+ "seconds": 77.021774408
+}

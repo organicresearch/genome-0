@@ -1,0 +1,161 @@
+{
+ "draw_names_in_allocation": 70,
+ "draw_shared": 59,
+ "shared_by_task": {
+  "draw04": [],
+  "draw05": [
+   "knife",
+   "mushroom",
+   "nose"
+  ],
+  "draw06": [
+   "eye"
+  ],
+  "draw07": [
+   "clock",
+   "rabbit",
+   "train"
+  ],
+  "draw08": [
+   "bicycle",
+   "tree"
+  ],
+  "draw09": [
+   "apple",
+   "cow"
+  ],
+  "draw10": [
+   "cat",
+   "horse"
+  ],
+  "draw11": [
+   "rain",
+   "umbrella"
+  ],
+  "draw12": [
+   "bench",
+   "broom",
+   "foot"
+  ],
+  "draw13": [
+   "bed",
+   "star"
+  ],
+  "draw14": [
+   "cake"
+  ],
+  "draw15": [
+   "butterfly",
+   "cloud",
+   "pear",
+   "pencil"
+  ],
+  "draw16": [
+   "bridge",
+   "car",
+   "face",
+   "hammer"
+  ],
+  "draw17": [
+   "zebra"
+  ],
+  "draw18": [
+   "castle",
+   "flower"
+  ],
+  "draw19": [
+   "banana",
+   "spider"
+  ],
+  "draw20": [
+   "strawberry"
+  ],
+  "draw21": [
+   "camera",
+   "flamingo",
+   "panda",
+   "suitcase"
+  ],
+  "draw22": [
+   "lion"
+  ],
+  "draw23": [
+   "elephant",
+   "fish"
+  ],
+  "draw24": [
+   "dog"
+  ],
+  "draw25": [
+   "book",
+   "duck",
+   "shoe",
+   "tent"
+  ],
+  "draw26": [
+   "bat",
+   "truck"
+  ],
+  "draw27": [
+   "shark",
+   "square"
+  ],
+  "draw28": [],
+  "draw29": [
+   "house",
+   "spoon"
+  ],
+  "draw30": [
+   "pizza"
+  ],
+  "draw31": [
+   "airplane",
+   "cup",
+   "fence",
+   "frog"
+  ],
+  "draw32": [],
+  "draw33": [
+   "whale"
+  ]
+ },
+ "novel_category_draw": {
+  "n": 60,
+  "tasks": 3,
+  "hits": [
+   50,
+   50
+  ],
+  "delta": 0.0,
+  "interval": [
+   -5.0,
+   5.0
+  ]
+ },
+ "overlap_draw": {
+  "n": 540,
+  "tasks": 27,
+  "hits": [
+   420,
+   411
+  ],
+  "delta": 1.6666666666666667,
+  "interval": [
+   -0.9259259259259259,
+   4.2592592592592595
+  ]
+ },
+ "sensitivity": {
+  "n": 420,
+  "tasks": 21,
+  "hits": [
+   355,
+   324
+  ],
+  "delta": 7.380952380952381,
+  "interval": [
+   4.761904761904762,
+   10.0
+  ]
+ }
+}

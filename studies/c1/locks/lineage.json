@@ -1,0 +1,70 @@
+{
+ "census": "0d2c314aa2daf4c4fe12329fd559e2a5f57a9d116e824cc43dab5f7cff880eb2",
+ "links": "5eae23819c276bf33aaac18c0f1609dbcd533e06e8b5c2fea3e600e96c029207",
+ "y": "f0e3cda6dbe16b74ffad61cda3529199ecb254f80a8319eb515167bf46c21cd3",
+ "index": {
+  "cifar-large": {
+   "start": 0,
+   "n": 19850,
+   "sha": "3af0e1fed83c2e9b389d1803ff86fcf4723895bc8ab37c552ab7e2fa8e0a4687",
+   "x": "8ef46c4cfd8acdfafb86c52f0ad1a4394f58ae658c2c2bf4fc9410950569c0fe",
+   "y": "d0a8f1907ae7dbbfbf9344f0ffb97b29999426c2be72b657e9b3f4c3ee4dd858",
+   "groups": 692,
+   "trajectories": 801
+  },
+  "cifar-small": {
+   "start": 19850,
+   "n": 30527,
+   "sha": "377d2103c55395f5be6858ade68f7b1089aa57611768d9cce2ae167a8b6b517e",
+   "x": "872f5c4283a3c59ae72b6f7bd8ebdd6230bcd9dae982e8d64ca9325859578623",
+   "y": "776c78901ba727ef6e9a1a97bffcad5138186d3bbc62c15dbb641ede94094e5e",
+   "groups": 1233,
+   "trajectories": 1233
+  },
+  "usps": {
+   "start": 50377,
+   "n": 14098,
+   "sha": "3fd0b4d95d8b2d5d509f330f010d11ef6a9df830acf73f6911daefc3f21673d8",
+   "x": "b00190cd6f51c5849f91daa99ffe7ed8cbfe0c62148510b44ba45f4223840540",
+   "y": "4b3ac6dfee0e7abce862101f526cfbcdb79e7cd99614a0224b07d0e60ebad178",
+   "groups": 2349,
+   "trajectories": 2354
+  },
+  "mnist": {
+   "start": 64475,
+   "n": 13982,
+   "sha": "08e90b86fff9d64d16ec2080d49d3debc42f5e1987de049bf4c6df1e8fa083e5",
+   "x": "6ce23dbb996f65a909b9ba909b098641d72dec7484e0353275cf81a50653caea",
+   "y": "01be16b9f0a3fe8d7bc51a9d9ad3487e80f6746fec901a1feca76f8edbb415c2",
+   "groups": 2329,
+   "trajectories": 2332
+  },
+  "stl-small": {
+   "start": 78457,
+   "n": 14355,
+   "sha": "319e61bdabc9c5e12d25a4776781d502f67825364bd3dca35ec876b93d39748b",
+   "x": "56615e7c5a9d98eb1902b918090cd238b064490458864bf2b7ffce8d4641756c",
+   "y": "f50942e31a459f41d80ddae12c8ee0f7561c7f35f0b72fa0c2d7a52553c1c326",
+   "groups": 2396,
+   "trajectories": 2397
+  },
+  "stl-large": {
+   "start": 92812,
+   "n": 13843,
+   "sha": "f93fc8c2641a95523dcf37d7cec0d7ad024910d3eeb93be39cd9a05c8d6163de",
+   "x": "af45682b91cf77b5777c11ae5c2af7fcac974568a62333682ab03a0175c81192",
+   "y": "a75886096ae406d1a774095a94b3497cd25f2e54a7f1097847fef5acfa0c5580",
+   "groups": 2306,
+   "trajectories": 2309
+  },
+  "fashion": {
+   "start": 106655,
+   "n": 14585,
+   "sha": "117115948599684591abe23ab32d1b89f50a61543b79353b8edb9e1e33b7a997",
+   "x": "596161295181e2c0c477f02c9cb80e1c646fd0440c985dbb498efcd12f92a658",
+   "y": "48f35e15d70a25f3f0a4429ce90a2350f84f3dbc08e3bd6161a0b23cd828904e",
+   "groups": 2435,
+   "trajectories": 2438
+  }
+ }
+}

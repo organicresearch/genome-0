@@ -1,0 +1,18 @@
+{
+ "totals": {
+  "temperature-train": 11520,
+  "temperature-validation": 1200,
+  "temperature-assessment": 1200,
+  "threshold-train": 11520,
+  "threshold-validation": 1200,
+  "threshold-assessment": 1200,
+  "confirm-train": 184320,
+  "confirm-validation": 19200,
+  "confirm-assessment": 19200,
+  "repeat-train": 38400,
+  "repeat-validation": 4000,
+  "repeat-assessment": 4000
+ },
+ "distinct": 296960,
+ "duplicate": []
+}

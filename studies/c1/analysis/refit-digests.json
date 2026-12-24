@@ -1,0 +1,322 @@
+[
+ {
+  "run": "retrained-all",
+  "file": "stats/models/121240-236-13007.safetensors",
+  "sha256": "7ebe5b77b125f63989686404561e8aaed6c77dfd96cb2c9931cfe217cbc16884"
+ },
+ {
+  "run": "retrained-all",
+  "file": "stats/models/121240-236-20011.safetensors",
+  "sha256": "3b154c4a76ebf1824544fd19d9c1de461a9cd64ec700a462dcaba7a633bbd91e"
+ },
+ {
+  "run": "retrained-all",
+  "file": "stats/models/121240-236-30011.safetensors",
+  "sha256": "b5cf057673b71631fb82de8294093c54fd8a8f64e02bb7770efd5d774295ddbb"
+ },
+ {
+  "run": "retrained-all",
+  "file": "stats/models/121240-236-4027.safetensors",
+  "sha256": "bd4ace7e45c4d8baac5c3135326ee4bb9ecd3082c80e78d15744e3a99e724b41"
+ },
+ {
+  "run": "retrained-all",
+  "file": "stats/models/121240-236-8191.safetensors",
+  "sha256": "ea6acedc3a727b37b87b429df983b1f2b8fab14150d85d5a0fbec03db6df2cda"
+ },
+ {
+  "run": "retrained-all",
+  "file": "stats/models/121240-70-13007.safetensors",
+  "sha256": "04847df138bab0c5be53b0b1eeb7d2a1294bb69835dd9226bfc803ff7beb7a10"
+ },
+ {
+  "run": "retrained-all",
+  "file": "stats/models/121240-70-20011.safetensors",
+  "sha256": "f5485d2bc7041d8fc4f88d3af8936176fe4b80c9629eaf842c37fbae3c295ec1"
+ },
+ {
+  "run": "retrained-all",
+  "file": "stats/models/121240-70-30011.safetensors",
+  "sha256": "1295921caa0aedc2cfac7184fdceb62fb5c5167a4bd3b6ab05f06b77ebb31b8d"
+ },
+ {
+  "run": "retrained-all",
+  "file": "stats/models/121240-70-4027.safetensors",
+  "sha256": "aa6673d3bea9c175628d2262123491fff258b3071e03537a671df0f8605e648e"
+ },
+ {
+  "run": "retrained-all",
+  "file": "stats/models/121240-70-8191.safetensors",
+  "sha256": "3bd0e0bf8133c1f282b435b5f7a60acd2881da742e239c6ab96482e0f156506d"
+ },
+ {
+  "run": "retrained-all",
+  "file": "stats/models/121240-combo-13007.safetensors",
+  "sha256": "3e06fa50285d9ba5d2b078a045141fb296f9e0b8aadb998a7a55856010617aef"
+ },
+ {
+  "run": "retrained-all",
+  "file": "stats/models/121240-combo-20011.safetensors",
+  "sha256": "9b973888c32e461306d8a7251271758399e01e7780b8bda7ecbe74583ed43b2f"
+ },
+ {
+  "run": "retrained-all",
+  "file": "stats/models/121240-combo-30011.safetensors",
+  "sha256": "cc19691d3033f6fd5e0f4387cf463cd344d8ddb9f2bf5c24b4395e4f52bb25ed"
+ },
+ {
+  "run": "retrained-all",
+  "file": "stats/models/121240-combo-4027.safetensors",
+  "sha256": "3938a5d462ed2953b52ece5b8d076ea56f2e55d760225940d4ea60b9e8366e0a"
+ },
+ {
+  "run": "retrained-all",
+  "file": "stats/models/121240-combo-8191.safetensors",
+  "sha256": "e1b2a391ec66f972d3d01685cd8d830a19bfad0916f98b7cc9e7db90f085fd38"
+ },
+ {
+  "run": "retrained-all",
+  "file": "stats/models/19850-236-13007.safetensors",
+  "sha256": "59a22485a98a47ef2f3e461efb52f8faf1c063a07d2307c6c2276720d071695e"
+ },
+ {
+  "run": "retrained-all",
+  "file": "stats/models/19850-236-20011.safetensors",
+  "sha256": "42d7dd2283f663d8ec0e049ce1fe1ff4ec33b135290bb1ae5326aa95aae2d5d0"
+ },
+ {
+  "run": "retrained-all",
+  "file": "stats/models/19850-236-30011.safetensors",
+  "sha256": "9565f6618c53e4571fe32a0b47462875068193c8788bb8a99f96994f3199b043"
+ },
+ {
+  "run": "retrained-all",
+  "file": "stats/models/19850-236-4027.safetensors",
+  "sha256": "9c041960cf6032b972a6f6ab4fbe2316f24c99abf82015e2248f4d070902cc3a"
+ },
+ {
+  "run": "retrained-all",
+  "file": "stats/models/19850-236-8191.safetensors",
+  "sha256": "296be0a293e90869e855e07454909abce2f5d94fabe6217f38411d413472d8bd"
+ },
+ {
+  "run": "retrained-all",
+  "file": "stats/models/19850-70-13007.safetensors",
+  "sha256": "66cdab96a9e80161e18d9a2f1599801890e633ea4bdbbaff6f127c1d570c47e3"
+ },
+ {
+  "run": "retrained-all",
+  "file": "stats/models/19850-70-20011.safetensors",
+  "sha256": "00e7a762a7fc6c637da648f1b2a989abe05e1891360725a0f59f50af03a3f922"
+ },
+ {
+  "run": "retrained-all",
+  "file": "stats/models/19850-70-30011.safetensors",
+  "sha256": "e3eac3a3fa7fdf89d7df268affe87cbe39f92d2705227fe751308a6936739a11"
+ },
+ {
+  "run": "retrained-all",
+  "file": "stats/models/19850-70-4027.safetensors",
+  "sha256": "039931855231f8aad7803622c5f46a3638ac421fbde46be81aed6d4168d86433"
+ },
+ {
+  "run": "retrained-all",
+  "file": "stats/models/19850-70-8191.safetensors",
+  "sha256": "27913cdbd7b85dc665f0207ffeeb2efe498707499b33936966dadd177abf9d64"
+ },
+ {
+  "run": "retrained-all",
+  "file": "stats/models/19850-combo-13007.safetensors",
+  "sha256": "7716d533022534ed02bb0a915e8d48368aaaf3a0d9ac3a1e17750fa5a85a7b4f"
+ },
+ {
+  "run": "retrained-all",
+  "file": "stats/models/19850-combo-20011.safetensors",
+  "sha256": "406e92e64751ae77de2d704ba4eff3020e56a0afc9c49eeb8438720bb1b2a4c1"
+ },
+ {
+  "run": "retrained-all",
+  "file": "stats/models/19850-combo-30011.safetensors",
+  "sha256": "a6b325eb124ec7f2f0ec36cc3879b9d3b3434a42cd08b79a6496b8de922d7b7f"
+ },
+ {
+  "run": "retrained-all",
+  "file": "stats/models/19850-combo-4027.safetensors",
+  "sha256": "d1b8bc21b29a84332965390a1c823c823bd0a255c08b711ec5a06bbbbad1df0c"
+ },
+ {
+  "run": "retrained-all",
+  "file": "stats/models/19850-combo-8191.safetensors",
+  "sha256": "af04b97f846f83b5d7190b659bf69d3330f027c3b91e4e2147bdaa6fa75458d8"
+ },
+ {
+  "run": "retrained-all",
+  "file": "stats/readers/121240-236-13007.npz",
+  "sha256": "866f7cb66541aa01e53435a156bdc6c9b893c4e90dc453c18b348dde8227e474"
+ },
+ {
+  "run": "retrained-all",
+  "file": "stats/readers/121240-236-20011.npz",
+  "sha256": "6933b3ae0913b2231892e40829e4ddba87703d00945139ad6c786eda23953970"
+ },
+ {
+  "run": "retrained-all",
+  "file": "stats/readers/121240-236-30011.npz",
+  "sha256": "16f8dd8d181bd21fc5ce6540f86ca94b512b3bc245a47086593d5e0b2e0c30c7"
+ },
+ {
+  "run": "retrained-all",
+  "file": "stats/readers/121240-236-4027.npz",
+  "sha256": "3d3f3b2e2b0e8af3a6a339bba262c8fa9a3c494b051606e4879ac95be23bd8e3"
+ },
+ {
+  "run": "retrained-all",
+  "file": "stats/readers/121240-236-8191.npz",
+  "sha256": "a397db503659a38df7170105eb88a3efa5336f2621ee2f2da178a28e5ffc2388"
+ },
+ {
+  "run": "retrained-all",
+  "file": "stats/readers/121240-70-13007.npz",
+  "sha256": "3578d3da4e49d66c0b30ccdd1654b74079572139b151243e0fb50a5712574494"
+ },
+ {
+  "run": "retrained-all",
+  "file": "stats/readers/121240-70-20011.npz",
+  "sha256": "cc375a890db2a5d67dc2b708dc1236bff0038813751ba7de4be8b6db4f1ede24"
+ },
+ {
+  "run": "retrained-all",
+  "file": "stats/readers/121240-70-30011.npz",
+  "sha256": "14121b1e3586b88ccab7ece32e87a1cae16b4a90c7549766d4ad2030c70ee8d3"
+ },
+ {
+  "run": "retrained-all",
+  "file": "stats/readers/121240-70-4027.npz",
+  "sha256": "e673ceb4691113b1567a85a7c686eb7eb520a3d9c55e4dd4de84ea916463fcd7"
+ },
+ {
+  "run": "retrained-all",
+  "file": "stats/readers/121240-70-8191.npz",
+  "sha256": "7cfdd8aafb20c2da54a4c516d7bd46f430f47679a0a73b45cdc10f5bbf01a6e7"
+ },
+ {
+  "run": "retrained-all",
+  "file": "stats/readers/121240-combo-13007.npz",
+  "sha256": "dcd0d7ab1023aeb52dd806ccf34f6c0e0c40de23bf2573d5af7d21da80dda550"
+ },
+ {
+  "run": "retrained-all",
+  "file": "stats/readers/121240-combo-20011.npz",
+  "sha256": "76857c7cec816c3cdb04e946c02ad6e74f1d4adbaa4aecb2b746ee78307a6fcf"
+ },
+ {
+  "run": "retrained-all",
+  "file": "stats/readers/121240-combo-30011.npz",
+  "sha256": "908c642ea1441838be8ee598d75cb9e9773832232412909e1cfa268de013d642"
+ },
+ {
+  "run": "retrained-all",
+  "file": "stats/readers/121240-combo-4027.npz",
+  "sha256": "8101e621e87add9c1cdbf37fd68fc4d6adb064f682678bf7c802ed74d61355cf"
+ },
+ {
+  "run": "retrained-all",
+  "file": "stats/readers/121240-combo-8191.npz",
+  "sha256": "692e3a3ecdd810f6932e61c7a529dd39f7ab779a872b2c26f9827ce41ca3488d"
+ },
+ {
+  "run": "retrained-all",
+  "file": "stats/readers/19850-236-13007.npz",
+  "sha256": "90c8a956a10cbf9b8b8f5317eafe1727cc2d9ad61f076ec5cc1a85f3fc6bfa6c"
+ },
+ {
+  "run": "retrained-all",
+  "file": "stats/readers/19850-236-20011.npz",
+  "sha256": "6b7eff5d9bc54c3b3629122a0db7a1d7f8b7eb0839b0c14a712343b6f84457ec"
+ },
+ {
+  "run": "retrained-all",
+  "file": "stats/readers/19850-236-30011.npz",
+  "sha256": "71664b0dbd8465f98697b065765a76a0ce893b2ee552b167b39a756e1579fe57"
+ },
+ {
+  "run": "retrained-all",
+  "file": "stats/readers/19850-236-4027.npz",
+  "sha256": "ce58a273d978cd51eb86948ec7899026235bfb7627035829838fe6e8e899eb50"
+ },
+ {
+  "run": "retrained-all",
+  "file": "stats/readers/19850-236-8191.npz",
+  "sha256": "ff117ebb29def37122c5b6a00f9cfd5621da07e931a3a643588668fa268575e4"
+ },
+ {
+  "run": "retrained-all",
+  "file": "stats/readers/19850-70-13007.npz",
+  "sha256": "48dfffe9d62ab6f314a677691e6dbeaf85f95817a8a32788d4259c29ef7ac3c8"
+ },
+ {
+  "run": "retrained-all",
+  "file": "stats/readers/19850-70-20011.npz",
+  "sha256": "a5342d2090350880b38f1fdfb52223bb95fc610824b9a79b4c61e76bf56c6316"
+ },
+ {
+  "run": "retrained-all",
+  "file": "stats/readers/19850-70-30011.npz",
+  "sha256": "00d94a5182193ac600b1431a1aff3d13e9592c18fdba0fc2c49a6b8812c080fc"
+ },
+ {
+  "run": "retrained-all",
+  "file": "stats/readers/19850-70-4027.npz",
+  "sha256": "c17045fda29397b1294f952514f0a0e32dd8e5185d7e9eb1ac717b0c97fa70bb"
+ },
+ {
+  "run": "retrained-all",
+  "file": "stats/readers/19850-70-8191.npz",
+  "sha256": "5ac5d68d7ac86382f1e02bb81376e5167854ec35a58c857b69f3d742b34d2114"
+ },
+ {
+  "run": "retrained-all",
+  "file": "stats/readers/19850-combo-13007.npz",
+  "sha256": "a974350bd48832c3da5aa1faaae9291a594800ee210630ee351511cf9eb9ee06"
+ },
+ {
+  "run": "retrained-all",
+  "file": "stats/readers/19850-combo-20011.npz",
+  "sha256": "eef4f4b6a93ea263436e040b27a18a77e1435867ef2e03d82b8ad949f5b944c0"
+ },
+ {
+  "run": "retrained-all",
+  "file": "stats/readers/19850-combo-30011.npz",
+  "sha256": "55d72f219db709963c436ef6c72fc2d2d775b5fc9adef53713184163c54d82f9"
+ },
+ {
+  "run": "retrained-all",
+  "file": "stats/readers/19850-combo-4027.npz",
+  "sha256": "f67a68b6ad867037174a414699d472fcdbcba4ec9ab8cfc0ee3e3a3e569233b7"
+ },
+ {
+  "run": "retrained-all",
+  "file": "stats/readers/19850-combo-8191.npz",
+  "sha256": "116d674147d9fef00e36399c4a287b0e75160e312869465e6356b03ef14d97e7"
+ },
+ {
+  "run": "retrained-4027",
+  "file": "stats/models/121240-combo-4027.safetensors",
+  "sha256": "3938a5d462ed2953b52ece5b8d076ea56f2e55d760225940d4ea60b9e8366e0a"
+ },
+ {
+  "run": "retrained-4027",
+  "file": "stats/models/19850-combo-4027.safetensors",
+  "sha256": "d1b8bc21b29a84332965390a1c823c823bd0a255c08b711ec5a06bbbbad1df0c"
+ },
+ {
+  "run": "retrained-4027",
+  "file": "stats/readers/121240-combo-4027.npz",
+  "sha256": "8101e621e87add9c1cdbf37fd68fc4d6adb064f682678bf7c802ed74d61355cf"
+ },
+ {
+  "run": "retrained-4027",
+  "file": "stats/readers/19850-combo-4027.npz",
+  "sha256": "f67a68b6ad867037174a414699d472fcdbcba4ec9ab8cfc0ee3e3a3e569233b7"
+ }
+]

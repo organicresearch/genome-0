@@ -1,0 +1,474 @@
+{
+  "sources": {
+    "cifar-large": {
+      "trials": 1280,
+      "candidates": 33280,
+      "layout": [
+        [
+          16,
+          3,
+          3,
+          3
+        ],
+        [
+          16
+        ],
+        [
+          32,
+          16,
+          3,
+          3
+        ],
+        [
+          32
+        ],
+        [
+          15,
+          32,
+          3,
+          3
+        ],
+        [
+          15
+        ],
+        [
+          20,
+          60
+        ],
+        [
+          20
+        ],
+        [
+          10,
+          20
+        ],
+        [
+          10
+        ]
+      ],
+      "stats": "c5a54d801a3ae1ac8a4d9009a21a8478b66abe4c3f277528ec772312d93cdf4f",
+      "status": {
+        "start": 1280,
+        "fit": 19850,
+        "old_dev": 4664,
+        "old_test": 4430,
+        "extreme": 1331,
+        "nonfinite": 1725
+      },
+      "selection": "a90c3b0f7b40025d0f40f5132d8425a3676595734e429679cb6bc7a4aa3ae767",
+      "training_trajectories": 801,
+      "groups": 692,
+      "classes": [
+        4240,
+        5085,
+        4850,
+        5675
+      ]
+    },
+    "cifar-small": {
+      "trials": 1280,
+      "candidates": 33280,
+      "layout": [
+        [
+          8,
+          3,
+          5,
+          5
+        ],
+        [
+          8
+        ],
+        [
+          6,
+          8,
+          5,
+          5
+        ],
+        [
+          6
+        ],
+        [
+          4,
+          6,
+          2,
+          2
+        ],
+        [
+          4
+        ],
+        [
+          20,
+          36
+        ],
+        [
+          20
+        ],
+        [
+          10,
+          20
+        ],
+        [
+          10
+        ]
+      ],
+      "stats": "b7adfe3612708c102ab3e38be11c310dfb860ef7e4cb707271c72700d7ebf2da",
+      "status": {
+        "start": 1280,
+        "fit": 30527,
+        "extreme": 1448,
+        "nonfinite": 25
+      },
+      "selection": "380e62c5c9ca38cc5d7d317d0ad334352fd8aa9bbdf78a6cff12548b6eee230e",
+      "training_trajectories": 1233,
+      "groups": 1233,
+      "classes": [
+        7288,
+        7239,
+        8000,
+        8000
+      ]
+    },
+    "usps": {
+      "trials": 2560,
+      "candidates": 66560,
+      "layout": [
+        [
+          8,
+          1,
+          5,
+          5
+        ],
+        [
+          8
+        ],
+        [
+          6,
+          8,
+          5,
+          5
+        ],
+        [
+          6
+        ],
+        [
+          4,
+          6,
+          2,
+          2
+        ],
+        [
+          4
+        ],
+        [
+          20,
+          36
+        ],
+        [
+          20
+        ],
+        [
+          10,
+          20
+        ],
+        [
+          10
+        ]
+      ],
+      "stats": "04f79474098607d3a1d9bba55f2e6ccc738f50c6feeccb4dd7fa3536991352a1",
+      "status": {
+        "start": 2560,
+        "fit": 14098,
+        "epoch": 44641,
+        "prior": 50,
+        "extreme": 4461,
+        "nonfinite": 50,
+        "cross_source": 700
+      },
+      "selection": "4d93cd9080e61418dd01942312f192004f2b2a6b505f1b2f0d7f66a23753f33f",
+      "training_trajectories": 2354,
+      "groups": 2349,
+      "classes": [
+        3237,
+        3289,
+        3780,
+        3792
+      ]
+    },
+    "mnist": {
+      "trials": 2560,
+      "candidates": 66560,
+      "layout": [
+        [
+          8,
+          1,
+          5,
+          5
+        ],
+        [
+          8
+        ],
+        [
+          6,
+          8,
+          5,
+          5
+        ],
+        [
+          6
+        ],
+        [
+          4,
+          6,
+          2,
+          2
+        ],
+        [
+          4
+        ],
+        [
+          20,
+          36
+        ],
+        [
+          20
+        ],
+        [
+          10,
+          20
+        ],
+        [
+          10
+        ]
+      ],
+      "stats": "ebae7d5cba817d73d323d70435b8f71fddd8750305b127412129c86a8a09f801",
+      "status": {
+        "start": 2560,
+        "fit": 13982,
+        "epoch": 44281,
+        "extreme": 4791,
+        "cross_source": 800,
+        "prior": 146
+      },
+      "selection": "718ac0195775ad71125ccd51735362e376a14ffeb9b010ff69158069a6ad1628",
+      "training_trajectories": 2332,
+      "groups": 2329,
+      "classes": [
+        3216,
+        3230,
+        3762,
+        3774
+      ]
+    },
+    "stl-small": {
+      "trials": 2560,
+      "candidates": 66560,
+      "layout": [
+        [
+          8,
+          3,
+          5,
+          5
+        ],
+        [
+          8
+        ],
+        [
+          6,
+          8,
+          5,
+          5
+        ],
+        [
+          6
+        ],
+        [
+          4,
+          6,
+          2,
+          2
+        ],
+        [
+          4
+        ],
+        [
+          20,
+          36
+        ],
+        [
+          20
+        ],
+        [
+          10,
+          20
+        ],
+        [
+          10
+        ]
+      ],
+      "stats": "f4865843ddd414525bcfb4855f2048131b623d1d49af672afc4417ba356fc220",
+      "status": {
+        "start": 2560,
+        "fit": 14355,
+        "epoch": 45453,
+        "cross_source": 825,
+        "extreme": 3317,
+        "prior": 50
+      },
+      "selection": "15bfeeaa9bc83a251693ecf9eb22e9a668b380537a1b4a19635ada7875b7dac1",
+      "training_trajectories": 2397,
+      "groups": 2396,
+      "classes": [
+        3340,
+        3431,
+        3810,
+        3774
+      ]
+    },
+    "stl-large": {
+      "trials": 2560,
+      "candidates": 66560,
+      "layout": [
+        [
+          16,
+          3,
+          3,
+          3
+        ],
+        [
+          16
+        ],
+        [
+          32,
+          16,
+          3,
+          3
+        ],
+        [
+          32
+        ],
+        [
+          15,
+          32,
+          3,
+          3
+        ],
+        [
+          15
+        ],
+        [
+          20,
+          60
+        ],
+        [
+          20
+        ],
+        [
+          10,
+          20
+        ],
+        [
+          10
+        ]
+      ],
+      "stats": "b9c8d51e3393f9778c018483c6bb29438029db2dd5efd498cdb4e54be1315d70",
+      "status": {
+        "start": 2560,
+        "fit": 13843,
+        "epoch": 43841,
+        "cross_source": 775,
+        "extreme": 3488,
+        "nonfinite": 1953,
+        "unclean_start": 25,
+        "prior": 75
+      },
+      "selection": "59e21b6dabd7c54e4d4b91e8abf76ba405b02b030925145f5407cc389ed6b6b1",
+      "training_trajectories": 2309,
+      "groups": 2306,
+      "classes": [
+        3132,
+        3127,
+        3804,
+        3780
+      ]
+    },
+    "fashion": {
+      "trials": 2561,
+      "candidates": 66586,
+      "layout": [
+        [
+          8,
+          1,
+          5,
+          5
+        ],
+        [
+          8
+        ],
+        [
+          6,
+          8,
+          5,
+          5
+        ],
+        [
+          6
+        ],
+        [
+          4,
+          6,
+          2,
+          2
+        ],
+        [
+          4
+        ],
+        [
+          20,
+          36
+        ],
+        [
+          20
+        ],
+        [
+          10,
+          20
+        ],
+        [
+          10
+        ]
+      ],
+      "stats": "5373b8989d165f30a9ed5abf4712bcc47d31ae16e1755d0badd3e2abede03094",
+      "status": {
+        "start": 2560,
+        "fit": 14585,
+        "epoch": 46161,
+        "cross_source": 575,
+        "extreme": 2579,
+        "prior": 100,
+        "missing": 26
+      },
+      "selection": "ce197277113457555cf19285d84a44f3dc390e9cc03c0247716ddad0b86a2d3e",
+      "training_trajectories": 2438,
+      "groups": 2435,
+      "classes": [
+        3449,
+        3522,
+        3798,
+        3816
+      ]
+    }
+  },
+  "records": 121240,
+  "trajectories": 13864,
+  "linked": 13740,
+  "X": "f1cd17ae2dd472c1f7efa2da3ab5d0a89e4b2d861a23ced779bf192efee5c502",
+  "Y": "25dfbbf674c93bbbec4834b3306dac031adc3f8249d0a16034623ff0d3a34fd3",
+  "classes": [
+    27902,
+    28923,
+    31804,
+    32611
+  ],
+  "archives_bytes": 38668964870,
+  "slots": 399386
+}

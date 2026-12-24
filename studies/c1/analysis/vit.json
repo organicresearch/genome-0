@@ -1,0 +1,23 @@
+{
+ "weights": 11898,
+ "subjects": 1000,
+ "states": 4000,
+ "adaptor": [
+  3,
+  7,
+  11,
+  15,
+  17
+ ],
+ "validation": {
+  "change": 0.0737500000000001,
+  "change_lo": -0.1549999999999993,
+  "change_hi": 0.3212499999999997
+ },
+ "files": {
+  "forecast": "442767252721e174a77947020462747de2d6c52a61acdd98cb01e55555a803f9",
+  "predictions": "b71946295656315e300428a58c9f81ef54e5b5419a8765e90fbec7abbbe642a8",
+  "trajectory": "c968cee9bdf599115a0f5325168ae87f090b048729994d65f28ddc9de4eb78ba",
+  "comparison": "d915f454cfe0d9b5e0776e20349018b5010c540d91e46f6042c85be62014c833"
+ }
+}

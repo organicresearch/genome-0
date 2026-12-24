@@ -1,0 +1,13 @@
+{
+ "shape": [
+  19850,
+  1536
+ ],
+ "archive": "f14553c9e3794378f4161e9c6c91043d838b3847d393cef118a3cd88cf4e3187",
+ "new": "ef5c4fdeef7851cafcda07c9ee8fdbc0b1a4e45677cc72640452f80e351a6ffc",
+ "old": "149596a21ae497e1897c77eab72bde728269ce02fb730dd1582046f39ce9b3c3",
+ "difference": 2.1015625,
+ "mae": 0.00811897125095129,
+ "mean_cos": 0.9989806413650513,
+ "rows_exact": 0
+}

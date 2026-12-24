@@ -1,0 +1,15 @@
+n,method,mean,test,train,agreements,all_cases,primary_cases,changed,original_hits,cpu_hits,delta_points
+121240,augmented,False,True,True,1393,1400,960,4,696,696,0.0
+121240,design,False,True,True,1399,1400,960,1,658,659,0.10416666666666667
+121240,eil80,False,True,True,1400,1400,960,0,504,504,0.0
+121240,mean,False,True,True,1400,1400,960,0,343,343,0.0
+121240,path,False,True,True,1390,1400,960,6,510,508,-0.20833333333333334
+121240,stats,False,True,True,1400,1400,960,0,489,489,0.0
+121240,theta,False,True,True,1399,1400,960,0,494,494,0.0
+19850,augmented,False,True,True,1395,1400,960,2,472,472,0.0
+19850,design,False,True,True,1400,1400,960,0,426,426,0.0
+19850,eil80,False,True,True,1400,1400,960,0,300,300,0.0
+19850,mean,False,True,True,1400,1400,960,0,332,332,0.0
+19850,path,False,True,True,1398,1400,960,1,425,426,0.10416666666666667
+19850,stats,False,True,True,1400,1400,960,0,300,300,0.0
+19850,theta,False,True,True,1399,1400,960,1,379,378,-0.10416666666666667

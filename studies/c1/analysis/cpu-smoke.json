@@ -1,0 +1,58 @@
+{
+ "system": "macOS-27.0-arm64-arm-64bit",
+ "torch": "2.10.0",
+ "rows": [
+  {
+   "q": "draw00-02",
+   "activation": 0,
+   "initial_cpu": "ba4d9994bca9e7e0dfba8d37db08e7ea72c5cbcd453ba95dd5afe01538632515",
+   "initial_cloud": "0d252862cfd4f59fc4f01b3ebd6819aa1fadf93dbd60deeb2c5858d5181fbb5d",
+   "start_diff": 1.1920928955078125e-07,
+   "order": "1ea17b357c11ece65a28eef6c0f0d8db974e6b3855ad0f4c1d00887517d2b9a5",
+   "hits_cpu": 282,
+   "hits_cloud": 282,
+   "prediction_cpu": 2,
+   "final_cpu": "670b10c9de067379eebbb580b70881b3224c2033fef8b57f1faa846d3854328f",
+   "final_cloud": "617ca283d604b1c4c2bedd60886a199c2e56680372bd6e68f4fd0ce91c080144"
+  },
+  {
+   "q": "draw00-02",
+   "activation": 1,
+   "initial_cpu": "ba4d9994bca9e7e0dfba8d37db08e7ea72c5cbcd453ba95dd5afe01538632515",
+   "initial_cloud": "0d252862cfd4f59fc4f01b3ebd6819aa1fadf93dbd60deeb2c5858d5181fbb5d",
+   "start_diff": 1.1920928955078125e-07,
+   "order": "1ea17b357c11ece65a28eef6c0f0d8db974e6b3855ad0f4c1d00887517d2b9a5",
+   "hits_cpu": 283,
+   "hits_cloud": 295,
+   "prediction_cpu": 1,
+   "final_cpu": "c2391332cd239a29cba3758c30431e678ad2f8e9e58b54dcc357c71c58a75076",
+   "final_cloud": "6bab2ecbefbe16dcad3371bde43f091f5fa64bb20cd30ac4e0dba1ec95592b83"
+  },
+  {
+   "q": "draw00-02",
+   "activation": 2,
+   "initial_cpu": "ba4d9994bca9e7e0dfba8d37db08e7ea72c5cbcd453ba95dd5afe01538632515",
+   "initial_cloud": "0d252862cfd4f59fc4f01b3ebd6819aa1fadf93dbd60deeb2c5858d5181fbb5d",
+   "start_diff": 1.1920928955078125e-07,
+   "order": "1ea17b357c11ece65a28eef6c0f0d8db974e6b3855ad0f4c1d00887517d2b9a5",
+   "hits_cpu": 225,
+   "hits_cloud": 224,
+   "prediction_cpu": 2,
+   "final_cpu": "a8c38ef8973914a9a72c56dad158cac709a83524f216ccc68c2c25a95d84fb2e",
+   "final_cloud": "5380f9d1d44ab8042676c0ae992e67f17b99643053856cd49c5d626cafb293aa"
+  },
+  {
+   "q": "draw00-02",
+   "activation": 3,
+   "initial_cpu": "ba4d9994bca9e7e0dfba8d37db08e7ea72c5cbcd453ba95dd5afe01538632515",
+   "initial_cloud": "0d252862cfd4f59fc4f01b3ebd6819aa1fadf93dbd60deeb2c5858d5181fbb5d",
+   "start_diff": 1.1920928955078125e-07,
+   "order": "1ea17b357c11ece65a28eef6c0f0d8db974e6b3855ad0f4c1d00887517d2b9a5",
+   "hits_cpu": 290,
+   "hits_cloud": 293,
+   "prediction_cpu": 3,
+   "final_cpu": "46a7dd924146c31a27bcb9488dbbe4aed7e8d24e38c6b01ab6a397439ce34fbe",
+   "final_cloud": "82d7a42b6910ad9e134267852f2b9d07ee2178624786f78e1fe53e0a7f505bdb"
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "matched": 100,
+ "n": 1600,
+ "prediction_record": "472fe43a7e1d1f452cf3a915c738eb0f10fbc276ed869fb6ba1744f31d89dbbe",
+ "primary": {
+  "delta": 33.0,
+  "food": 40.5,
+  "hasy": 25.5,
+  "hi": 36.75,
+  "left": "plain",
+  "lo": 28.75,
+  "metric": "frozen",
+  "right": "full",
+  "unit": "pp"
+ },
+ "resamples": 50000,
+ "seed": 61603,
+ "status": "decline",
+ "task_index": "5a09c2a194189ab9fabaa949502b2624035983a9faf8b78488af2dcb34dd7946"
+}

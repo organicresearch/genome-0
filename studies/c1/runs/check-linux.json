@@ -1,0 +1,17 @@
+{
+ "cpu": "x86_64",
+ "os": "Linux",
+ "numpy": "2.5.5",
+ "sklearn": "1.8.0",
+ "design": "a9ae8b35d413825fc8cbfe3ac371402dae69af1afb1382f33cab691c44d483cf",
+ "design32": "ecbb5e292c7b3931cc06e60bc3b94e882e028ef8a7afb9f4ab8abc8e39c9cfff",
+ "trees": {
+  "roots": "7b86657ca80de21a2583b83f560caed2c6083932750415b42df1911ed23bf5ba",
+  "idx": "13fa0a82273325ca2d6edfc032a9157284974d03d7d93017d6889f24b733508b",
+  "feat": "6efad9463747e10a91f15d1a7621cfe990bdfbab5b5d21e608dbd4bf202624e7",
+  "cut": "d91e835401089e48c26246da2345a4e3b8fa6c9e8cdddba204072385075b93eb",
+  "prob": "b2f9532a79ebc853f4fba1f8e93d656b3d1c09e8ceb97f98c71fca083cf24c8b"
+ },
+ "sha": "34885b6c6a425a66846152acf51c537bed4dd4f0eda1cca38aef3a1ffbf18ac4",
+ "elapsed": 11.858291232000003
+}

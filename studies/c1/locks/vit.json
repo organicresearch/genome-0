@@ -1,0 +1,877 @@
+[
+ {
+  "q": "tiny02-00",
+  "task": "tiny02",
+  "stage": "reference",
+  "init": 802068488398450451,
+  "order": 430572839038029239
+ },
+ {
+  "q": "tiny02-01",
+  "task": "tiny02",
+  "stage": "reference",
+  "init": 441460461705988182,
+  "order": 485328279156907676
+ },
+ {
+  "q": "tiny02-02",
+  "task": "tiny02",
+  "stage": "reference",
+  "init": 647095367435861108,
+  "order": 13190665730535322
+ },
+ {
+  "q": "tiny02-03",
+  "task": "tiny02",
+  "stage": "reference",
+  "init": 814964157473466768,
+  "order": 360949037989287938
+ },
+ {
+  "q": "tiny02-04",
+  "task": "tiny02",
+  "stage": "reference",
+  "init": 401146562824685316,
+  "order": 128764711846883289
+ },
+ {
+  "q": "tiny03-00",
+  "task": "tiny03",
+  "stage": "reference",
+  "init": 447083665843718163,
+  "order": 1117031924162109909
+ },
+ {
+  "q": "tiny03-01",
+  "task": "tiny03",
+  "stage": "reference",
+  "init": 1030199798064628535,
+  "order": 416737926779417899
+ },
+ {
+  "q": "tiny03-02",
+  "task": "tiny03",
+  "stage": "reference",
+  "init": 756584658868087517,
+  "order": 892928696870478201
+ },
+ {
+  "q": "tiny03-03",
+  "task": "tiny03",
+  "stage": "reference",
+  "init": 459412319916795491,
+  "order": 693042000621461244
+ },
+ {
+  "q": "tiny03-04",
+  "task": "tiny03",
+  "stage": "reference",
+  "init": 542751809490156261,
+  "order": 698919339158386125
+ },
+ {
+  "q": "tiny04-00",
+  "task": "tiny04",
+  "stage": "reference",
+  "init": 69034748752026913,
+  "order": 105543873034542818
+ },
+ {
+  "q": "tiny04-01",
+  "task": "tiny04",
+  "stage": "reference",
+  "init": 143222517080716092,
+  "order": 1069257268908388871
+ },
+ {
+  "q": "tiny04-02",
+  "task": "tiny04",
+  "stage": "reference",
+  "init": 238912680618963049,
+  "order": 1082435648083618386
+ },
+ {
+  "q": "tiny04-03",
+  "task": "tiny04",
+  "stage": "reference",
+  "init": 109373524780850154,
+  "order": 1024580365514918597
+ },
+ {
+  "q": "tiny04-04",
+  "task": "tiny04",
+  "stage": "reference",
+  "init": 648991380847089216,
+  "order": 736591281446255203
+ },
+ {
+  "q": "tiny05-00",
+  "task": "tiny05",
+  "stage": "reference",
+  "init": 515537774379635219,
+  "order": 302092334618488650
+ },
+ {
+  "q": "tiny05-01",
+  "task": "tiny05",
+  "stage": "reference",
+  "init": 211903563881523975,
+  "order": 941744480383629102
+ },
+ {
+  "q": "tiny05-02",
+  "task": "tiny05",
+  "stage": "reference",
+  "init": 159162480313645453,
+  "order": 727762054254433514
+ },
+ {
+  "q": "tiny05-03",
+  "task": "tiny05",
+  "stage": "reference",
+  "init": 783477123860727735,
+  "order": 915068271289709107
+ },
+ {
+  "q": "tiny05-04",
+  "task": "tiny05",
+  "stage": "reference",
+  "init": 781939945427769596,
+  "order": 459352472171420725
+ },
+ {
+  "q": "tiny06-00",
+  "task": "tiny06",
+  "stage": "reference",
+  "init": 1144577111717168608,
+  "order": 679369827474119839
+ },
+ {
+  "q": "tiny06-01",
+  "task": "tiny06",
+  "stage": "reference",
+  "init": 705309606902594644,
+  "order": 1136777011641368544
+ },
+ {
+  "q": "tiny06-02",
+  "task": "tiny06",
+  "stage": "reference",
+  "init": 549128590097046507,
+  "order": 809904265722802924
+ },
+ {
+  "q": "tiny06-03",
+  "task": "tiny06",
+  "stage": "reference",
+  "init": 492491213704391590,
+  "order": 363138974079996426
+ },
+ {
+  "q": "tiny06-04",
+  "task": "tiny06",
+  "stage": "reference",
+  "init": 310489903884030924,
+  "order": 183343958655192476
+ },
+ {
+  "q": "draw04-00",
+  "task": "draw04",
+  "stage": "reference",
+  "init": 74793052815056074,
+  "order": 1052248221463757274
+ },
+ {
+  "q": "draw04-01",
+  "task": "draw04",
+  "stage": "reference",
+  "init": 853254733903258380,
+  "order": 548691734600323275
+ },
+ {
+  "q": "draw04-02",
+  "task": "draw04",
+  "stage": "reference",
+  "init": 635801302243365368,
+  "order": 318658695437466227
+ },
+ {
+  "q": "draw04-03",
+  "task": "draw04",
+  "stage": "reference",
+  "init": 334311511444250699,
+  "order": 778819839087168034
+ },
+ {
+  "q": "draw04-04",
+  "task": "draw04",
+  "stage": "reference",
+  "init": 756620611746636429,
+  "order": 1043705736816740780
+ },
+ {
+  "q": "draw05-00",
+  "task": "draw05",
+  "stage": "reference",
+  "init": 798386212945477572,
+  "order": 953559273682056351
+ },
+ {
+  "q": "draw05-01",
+  "task": "draw05",
+  "stage": "reference",
+  "init": 967607406834356971,
+  "order": 372469745770646693
+ },
+ {
+  "q": "draw05-02",
+  "task": "draw05",
+  "stage": "reference",
+  "init": 720338036059028491,
+  "order": 37851187921155247
+ },
+ {
+  "q": "draw05-03",
+  "task": "draw05",
+  "stage": "reference",
+  "init": 916786361443335790,
+  "order": 453723605905413622
+ },
+ {
+  "q": "draw05-04",
+  "task": "draw05",
+  "stage": "reference",
+  "init": 1112386454148465108,
+  "order": 988868007031594172
+ },
+ {
+  "q": "draw06-00",
+  "task": "draw06",
+  "stage": "reference",
+  "init": 739815963610232236,
+  "order": 37532390897513366
+ },
+ {
+  "q": "draw06-01",
+  "task": "draw06",
+  "stage": "reference",
+  "init": 578266439476286111,
+  "order": 860275745009274803
+ },
+ {
+  "q": "draw06-02",
+  "task": "draw06",
+  "stage": "reference",
+  "init": 295630697655118200,
+  "order": 1080626494153633103
+ },
+ {
+  "q": "draw06-03",
+  "task": "draw06",
+  "stage": "reference",
+  "init": 882619914370944345,
+  "order": 106888547566221720
+ },
+ {
+  "q": "draw06-04",
+  "task": "draw06",
+  "stage": "reference",
+  "init": 413778148287189903,
+  "order": 788454540755505305
+ },
+ {
+  "q": "draw07-00",
+  "task": "draw07",
+  "stage": "reference",
+  "init": 754982836598675046,
+  "order": 13451021560702378
+ },
+ {
+  "q": "draw07-01",
+  "task": "draw07",
+  "stage": "reference",
+  "init": 483627999620896981,
+  "order": 12225387393011431
+ },
+ {
+  "q": "draw07-02",
+  "task": "draw07",
+  "stage": "reference",
+  "init": 426039951427646830,
+  "order": 267109598679019461
+ },
+ {
+  "q": "draw07-03",
+  "task": "draw07",
+  "stage": "reference",
+  "init": 294477717762793339,
+  "order": 692800344542167320
+ },
+ {
+  "q": "draw07-04",
+  "task": "draw07",
+  "stage": "reference",
+  "init": 901186904398263703,
+  "order": 508731297503110468
+ },
+ {
+  "q": "draw08-00",
+  "task": "draw08",
+  "stage": "reference",
+  "init": 824392024048924815,
+  "order": 460037029402512084
+ },
+ {
+  "q": "draw08-01",
+  "task": "draw08",
+  "stage": "reference",
+  "init": 705555723403245434,
+  "order": 488512557910259007
+ },
+ {
+  "q": "draw08-02",
+  "task": "draw08",
+  "stage": "reference",
+  "init": 92338994869301291,
+  "order": 422146627033716572
+ },
+ {
+  "q": "draw08-03",
+  "task": "draw08",
+  "stage": "reference",
+  "init": 916967095823572770,
+  "order": 1120783078917534279
+ },
+ {
+  "q": "draw08-04",
+  "task": "draw08",
+  "stage": "reference",
+  "init": 160349448692206471,
+  "order": 635293935620045597
+ },
+ {
+  "q": "cifar00-00",
+  "task": "cifar00",
+  "stage": "reference",
+  "init": 1070665164395643407,
+  "order": 634413580148054504
+ },
+ {
+  "q": "cifar00-01",
+  "task": "cifar00",
+  "stage": "reference",
+  "init": 1020882525353258887,
+  "order": 624972980320702550
+ },
+ {
+  "q": "cifar00-02",
+  "task": "cifar00",
+  "stage": "reference",
+  "init": 472009277391603052,
+  "order": 73762129306884791
+ },
+ {
+  "q": "cifar00-03",
+  "task": "cifar00",
+  "stage": "reference",
+  "init": 279761964421459725,
+  "order": 356630756119648810
+ },
+ {
+  "q": "cifar00-04",
+  "task": "cifar00",
+  "stage": "reference",
+  "init": 1068747203615947338,
+  "order": 402214699845618180
+ },
+ {
+  "q": "cifar01-00",
+  "task": "cifar01",
+  "stage": "reference",
+  "init": 654654898052928739,
+  "order": 43184305642938922
+ },
+ {
+  "q": "cifar01-01",
+  "task": "cifar01",
+  "stage": "reference",
+  "init": 210454871898606478,
+  "order": 198479500893700992
+ },
+ {
+  "q": "cifar01-02",
+  "task": "cifar01",
+  "stage": "reference",
+  "init": 1032504337818650090,
+  "order": 332265128115183419
+ },
+ {
+  "q": "cifar01-03",
+  "task": "cifar01",
+  "stage": "reference",
+  "init": 544722284971990602,
+  "order": 301544796942037695
+ },
+ {
+  "q": "cifar01-04",
+  "task": "cifar01",
+  "stage": "reference",
+  "init": 281834285327977001,
+  "order": 15756571772727079
+ },
+ {
+  "q": "cifar02-00",
+  "task": "cifar02",
+  "stage": "reference",
+  "init": 581957203431783986,
+  "order": 1092187269676612578
+ },
+ {
+  "q": "cifar02-01",
+  "task": "cifar02",
+  "stage": "reference",
+  "init": 687393247469902518,
+  "order": 539443544796319638
+ },
+ {
+  "q": "cifar02-02",
+  "task": "cifar02",
+  "stage": "reference",
+  "init": 238741404718564316,
+  "order": 255581285530497233
+ },
+ {
+  "q": "cifar02-03",
+  "task": "cifar02",
+  "stage": "reference",
+  "init": 862462100314320284,
+  "order": 753587842840184608
+ },
+ {
+  "q": "cifar02-04",
+  "task": "cifar02",
+  "stage": "reference",
+  "init": 97856457890505526,
+  "order": 948655529912880420
+ },
+ {
+  "q": "cifar03-00",
+  "task": "cifar03",
+  "stage": "reference",
+  "init": 100254044208036628,
+  "order": 641586265513612623
+ },
+ {
+  "q": "cifar03-01",
+  "task": "cifar03",
+  "stage": "reference",
+  "init": 573962571437236607,
+  "order": 15946079985409588
+ },
+ {
+  "q": "cifar03-02",
+  "task": "cifar03",
+  "stage": "reference",
+  "init": 314166745572914212,
+  "order": 398772206906361583
+ },
+ {
+  "q": "cifar03-03",
+  "task": "cifar03",
+  "stage": "reference",
+  "init": 252306025682262944,
+  "order": 333549000740026728
+ },
+ {
+  "q": "cifar03-04",
+  "task": "cifar03",
+  "stage": "reference",
+  "init": 1102179547729046704,
+  "order": 637272713528745575
+ },
+ {
+  "q": "cifar04-00",
+  "task": "cifar04",
+  "stage": "reference",
+  "init": 798651439865629023,
+  "order": 678491690747909845
+ },
+ {
+  "q": "cifar04-01",
+  "task": "cifar04",
+  "stage": "reference",
+  "init": 493293934306787280,
+  "order": 241649821599380092
+ },
+ {
+  "q": "cifar04-02",
+  "task": "cifar04",
+  "stage": "reference",
+  "init": 1109837244451557072,
+  "order": 623640001767306153
+ },
+ {
+  "q": "cifar04-03",
+  "task": "cifar04",
+  "stage": "reference",
+  "init": 800873678525200465,
+  "order": 270049989930240419
+ },
+ {
+  "q": "cifar04-04",
+  "task": "cifar04",
+  "stage": "reference",
+  "init": 861389067726376857,
+  "order": 367700213729647555
+ },
+ {
+  "q": "tiny07-r00",
+  "task": "tiny07",
+  "stage": "transfer",
+  "init": 539583145603223493,
+  "order": 654863388104897038
+ },
+ {
+  "q": "tiny07-r01",
+  "task": "tiny07",
+  "stage": "transfer",
+  "init": 407592343054109401,
+  "order": 1059013831889074295
+ },
+ {
+  "q": "tiny07-r02",
+  "task": "tiny07",
+  "stage": "transfer",
+  "init": 571217812455818252,
+  "order": 464583134105716518
+ },
+ {
+  "q": "tiny07-r03",
+  "task": "tiny07",
+  "stage": "transfer",
+  "init": 1071919919360154419,
+  "order": 522927456674926171
+ },
+ {
+  "q": "tiny07-r04",
+  "task": "tiny07",
+  "stage": "transfer",
+  "init": 679852455719643877,
+  "order": 290912637852221766
+ },
+ {
+  "q": "tiny08-r00",
+  "task": "tiny08",
+  "stage": "transfer",
+  "init": 554532459512177457,
+  "order": 703994104434409963
+ },
+ {
+  "q": "tiny08-r01",
+  "task": "tiny08",
+  "stage": "transfer",
+  "init": 106102409725573677,
+  "order": 973663122668815023
+ },
+ {
+  "q": "tiny08-r02",
+  "task": "tiny08",
+  "stage": "transfer",
+  "init": 853742675404847360,
+  "order": 644798486958818273
+ },
+ {
+  "q": "tiny08-r03",
+  "task": "tiny08",
+  "stage": "transfer",
+  "init": 649724769740941070,
+  "order": 1128844373811503759
+ },
+ {
+  "q": "tiny08-r04",
+  "task": "tiny08",
+  "stage": "transfer",
+  "init": 1058270072278805695,
+  "order": 861766804726097087
+ },
+ {
+  "q": "tiny09-r00",
+  "task": "tiny09",
+  "stage": "transfer",
+  "init": 166739916762275755,
+  "order": 130949115172876477
+ },
+ {
+  "q": "tiny09-r01",
+  "task": "tiny09",
+  "stage": "transfer",
+  "init": 232022403992464781,
+  "order": 587500653827486329
+ },
+ {
+  "q": "tiny09-r02",
+  "task": "tiny09",
+  "stage": "transfer",
+  "init": 393007157162352498,
+  "order": 105605862409023895
+ },
+ {
+  "q": "tiny09-r03",
+  "task": "tiny09",
+  "stage": "transfer",
+  "init": 150240435352124967,
+  "order": 344584249279679255
+ },
+ {
+  "q": "tiny09-r04",
+  "task": "tiny09",
+  "stage": "transfer",
+  "init": 920261787115233769,
+  "order": 521118012705811960
+ },
+ {
+  "q": "tiny10-r00",
+  "task": "tiny10",
+  "stage": "transfer",
+  "init": 478441786218531640,
+  "order": 689186640650806171
+ },
+ {
+  "q": "tiny10-r01",
+  "task": "tiny10",
+  "stage": "transfer",
+  "init": 368378469425199167,
+  "order": 182384964861338307
+ },
+ {
+  "q": "tiny10-r02",
+  "task": "tiny10",
+  "stage": "transfer",
+  "init": 765760340584598514,
+  "order": 579550681123098021
+ },
+ {
+  "q": "tiny10-r03",
+  "task": "tiny10",
+  "stage": "transfer",
+  "init": 446100889918936766,
+  "order": 617383889534038037
+ },
+ {
+  "q": "tiny10-r04",
+  "task": "tiny10",
+  "stage": "transfer",
+  "init": 653123215143285656,
+  "order": 327779085434782307
+ },
+ {
+  "q": "tiny11-r00",
+  "task": "tiny11",
+  "stage": "transfer",
+  "init": 455895987771292528,
+  "order": 286824914903941743
+ },
+ {
+  "q": "tiny11-r01",
+  "task": "tiny11",
+  "stage": "transfer",
+  "init": 727667884053045987,
+  "order": 199056955712695506
+ },
+ {
+  "q": "tiny11-r02",
+  "task": "tiny11",
+  "stage": "transfer",
+  "init": 143294168064843332,
+  "order": 899879878632491687
+ },
+ {
+  "q": "tiny11-r03",
+  "task": "tiny11",
+  "stage": "transfer",
+  "init": 919242356136946855,
+  "order": 836537254965364262
+ },
+ {
+  "q": "tiny11-r04",
+  "task": "tiny11",
+  "stage": "transfer",
+  "init": 781173561607916148,
+  "order": 144306165599201708
+ },
+ {
+  "q": "draw09-r00",
+  "task": "draw09",
+  "stage": "transfer",
+  "init": 322836675312752678,
+  "order": 146173939545609652
+ },
+ {
+  "q": "draw09-r01",
+  "task": "draw09",
+  "stage": "transfer",
+  "init": 945784918685634999,
+  "order": 127397491474666552
+ },
+ {
+  "q": "draw09-r02",
+  "task": "draw09",
+  "stage": "transfer",
+  "init": 416729411290899607,
+  "order": 1099156877554750294
+ },
+ {
+  "q": "draw09-r03",
+  "task": "draw09",
+  "stage": "transfer",
+  "init": 933241572293091697,
+  "order": 632809308663158983
+ },
+ {
+  "q": "draw09-r04",
+  "task": "draw09",
+  "stage": "transfer",
+  "init": 573650728110626980,
+  "order": 187227512567699689
+ },
+ {
+  "q": "draw10-r00",
+  "task": "draw10",
+  "stage": "transfer",
+  "init": 544693719920623268,
+  "order": 251403680355662327
+ },
+ {
+  "q": "draw10-r01",
+  "task": "draw10",
+  "stage": "transfer",
+  "init": 421271303641809278,
+  "order": 787427830233578257
+ },
+ {
+  "q": "draw10-r02",
+  "task": "draw10",
+  "stage": "transfer",
+  "init": 1079540054556130585,
+  "order": 504695027881444766
+ },
+ {
+  "q": "draw10-r03",
+  "task": "draw10",
+  "stage": "transfer",
+  "init": 544714937642403858,
+  "order": 740319525273240467
+ },
+ {
+  "q": "draw10-r04",
+  "task": "draw10",
+  "stage": "transfer",
+  "init": 835839946991997365,
+  "order": 747972217151692615
+ },
+ {
+  "q": "draw11-r00",
+  "task": "draw11",
+  "stage": "transfer",
+  "init": 366411662872329839,
+  "order": 368718897961204977
+ },
+ {
+  "q": "draw11-r01",
+  "task": "draw11",
+  "stage": "transfer",
+  "init": 715514584137894854,
+  "order": 227234833108008305
+ },
+ {
+  "q": "draw11-r02",
+  "task": "draw11",
+  "stage": "transfer",
+  "init": 1007775795422323605,
+  "order": 1050223193151995823
+ },
+ {
+  "q": "draw11-r03",
+  "task": "draw11",
+  "stage": "transfer",
+  "init": 530565614368197472,
+  "order": 278413035477100636
+ },
+ {
+  "q": "draw11-r04",
+  "task": "draw11",
+  "stage": "transfer",
+  "init": 32277868034907277,
+  "order": 1134067809750476874
+ },
+ {
+  "q": "draw12-r00",
+  "task": "draw12",
+  "stage": "transfer",
+  "init": 157314296947814545,
+  "order": 783960260065731801
+ },
+ {
+  "q": "draw12-r01",
+  "task": "draw12",
+  "stage": "transfer",
+  "init": 609816234157219223,
+  "order": 898094350390354384
+ },
+ {
+  "q": "draw12-r02",
+  "task": "draw12",
+  "stage": "transfer",
+  "init": 352094849042458643,
+  "order": 125130663167078650
+ },
+ {
+  "q": "draw12-r03",
+  "task": "draw12",
+  "stage": "transfer",
+  "init": 460731080797772866,
+  "order": 977401076356465451
+ },
+ {
+  "q": "draw12-r04",
+  "task": "draw12",
+  "stage": "transfer",
+  "init": 473148560003685596,
+  "order": 882872974011182745
+ },
+ {
+  "q": "draw13-r00",
+  "task": "draw13",
+  "stage": "transfer",
+  "init": 1134756045220062637,
+  "order": 154288103668441269
+ },
+ {
+  "q": "draw13-r01",
+  "task": "draw13",
+  "stage": "transfer",
+  "init": 548551854940638571,
+  "order": 398532504996990265
+ },
+ {
+  "q": "draw13-r02",
+  "task": "draw13",
+  "stage": "transfer",
+  "init": 1056113065467850165,
+  "order": 802102444758542057
+ },
+ {
+  "q": "draw13-r03",
+  "task": "draw13",
+  "stage": "transfer",
+  "init": 36152155287029979,
+  "order": 739893519243710393
+ },
+ {
+  "q": "draw13-r04",
+  "task": "draw13",
+  "stage": "transfer",
+  "init": 37305710724565515,
+  "order": 576617915721640331
+ }
+]

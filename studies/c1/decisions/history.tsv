@@ -1,0 +1,31 @@
+revision	date_timezone_included	decision
+ea9d030b3b52481dd9f0d4cc6531d6b559f1490e	2026-12-24T03:56:51+05:30	Freeze G0-C1 task allocation, primary contrast, thresholds and training schedules
+8d5b93622346b1227fa1a135f232f805b0590a5c	2026-12-24T03:58:53+05:30	Implement audited class and image selection and cost reservation
+e860ae258c0f0bd30b1ce9110503d3782ee2a140	2026-12-24T03:59:22+05:30	Include booking module at worker import
+77f1280d218ab3903ff2519110ba844ce9adf08f	2026-12-24T03:59:52+05:30	Isolate supervised reader training and five complete seed sets
+34f54b4efa179e91b8edb6db415148b1ef556cdb	2026-12-24T04:02:23+05:30	Lock grouped subject implementation and input evidence
+535cadcce8b6bde3baf118604a7d7ef5af4420b1	2026-12-24T04:03:39+05:30	Track exact fitting groups and shorten GPU timeouts after development run
+10e7dddb89f4d12c88955b0c1952129f43755427	2026-12-24T04:04:01+05:30	Stage source weights for matched full-pool representations
+f699a95a5fc8eb9bc9dc12b12396d0dc37e3f97b	2026-12-24T04:04:20+05:30	Create isolated public download parent before staging
+be04b1b76c76cf5a5cb1de1cc537a606015bdf0b	2026-12-24T04:05:10+05:30	Verify aligned raw weights and add path and prior-art representations
+9038c1d0bdce20a94652cc254e4f16dd0218ae4b	2026-12-24T04:08:22+05:30	Blind the reader inputs and verify frozen encoder tokenization
+d6fe0f356fe951454e7bda3be65ee29d50b65238	2026-12-24T04:09:08+05:30	Freeze independent calibration and split forecast implementation
+6f9454a91962dc5661e58d7badf32fe46512fc62	2026-12-24T04:10:13+05:30	Keep calibrated operating point fixed and run equal-label learner controls
+28baf4cceb41446d8fbc31122db40426df22225a	2026-12-24T04:11:08+05:30	Correct historical component metadata before joining evaluation labels
+8e3af12864d024ea9ce981e57ed64fbac88e59bc	2026-12-24T04:12:35+05:30	Preserve all held-out logits and audit connected and broken transformations
+cdc5493d534c90a79fc9e760c236ac7df48b9c45	2026-12-24T04:14:02+05:30	Verify platform effects on feature and forest replication
+663d0e17d23e3f1096ebb73e662b36b3cd7480a2	2026-12-24T04:15:06+05:30	Lock task-resampling, Holm and independent fit contrasts before unblinding
+cca5a42e59b0182b035b557ed1d5d3c92263788c	2026-12-24T04:15:53+05:30	Fix standalone baseline eligibility to the two matched feature contracts and six learners
+99f4fac88e440352fd0271a2e7cdc7202ad319c8	2026-12-24T04:17:30+05:30	Fit common supervised readouts on matched source cases
+11568ca309f60b79d886fdeb5cf1576b3a81ac64	2026-12-24T04:18:41+05:30	Check all temporal and control cohorts and their paired schedules
+b33f7e69d7794b77d6597277acf83eabdb0d0a0a	2026-12-24T04:21:49+05:30	Predefine exploratory normalization decomposition and disjoint task diagnostics
+b6194e1bca0231e810cea40f26e773c0eb487118	2026-12-24T04:25:39+05:30	Quantify utility, confidence, matched representation contrasts and symmetry behavior
+70ab7497dc879d62b9098e417a7a54588bcc08d8	2026-12-24T04:33:34+05:30	Record policy transfer diagnostics and fix behavioral evaluation before fresh 30-epoch replay
+746a3ef2479984814231364aa494f8e3a26915c4	2026-12-24T04:33:56+05:30	Complete paired inference runner and validate all transform families on CPU
+1bda7e287f7b702a8c3775ba2c627650863faad9	2026-12-24T04:36:44+05:30	Compare decisions after candidate substitution and independently regenerate the core study from pixels
+f60201e1af720ba2936175f69ec2c1d920fb9e8f	2026-12-24T04:50:15+05:30	Add subgroup contrasts, three-digit precision, training-only representation checks and reproducible plots
+5cf820fc48ee471009c59f8a4b3659bcc6cc1757	2026-12-24T05:08:03+05:30	Record exact-kernel sensitivity plan, exposure checks and verified paired tables
+ec2c399094155130f58ea36b2a8bd1f8be21db9e	2026-12-24T05:26:47+05:30	Specify a separate transformer test of the normalization result after the main experiments
+13443f8009c573593be22788f773dd07f70e438f	2026-12-24T05:28:52+05:30	Freeze the 125 matched octets and verify grouped attention and training against independent CPU operations
+4dc1d1d0ed75d0cfa6d3fd0dba18ad37def01867	2026-12-24T05:31:52+05:30	Record standalone held-out ViT study and freeze dimension-matched projection contrasts
+39d8cee6047cf52f1ea2c5e1ecd4e4e28ef4d6fc	2026-12-24T06:12:28+05:30	Complete G0-C1, record all measured panels, and add offline reproduction and independent audits

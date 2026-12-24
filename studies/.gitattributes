@@ -1,0 +1,6 @@
+# Preserve archived bytes in all checkouts, including CSV line endings.
+* -text
+*.csv whitespace=cr-at-eol
+*.npz binary
+*.gz binary
+*.zip binary

@@ -1,0 +1,242 @@
+[
+ {
+  "task": "draw04",
+  "name": "q00.png",
+  "position": 0,
+  "category": "dragon",
+  "index": 416,
+  "sha256": "f888cda8b68b5f24e3514addb9b0011385a643fcbbca4b57df7c82b51b619035"
+ },
+ {
+  "task": "draw04",
+  "name": "q01.png",
+  "position": 0,
+  "category": "campfire",
+  "index": 830,
+  "sha256": "664a1b5d5078525336aaa288d9c5dbe55a5d73f800c892f67560d1e208cb3c83"
+ },
+ {
+  "task": "draw04",
+  "name": "q02.png",
+  "position": 0,
+  "category": "map",
+  "index": 797,
+  "sha256": "3163878fa3ef32ea0cba6c46c9c8b27116e3beda33448f0fa4f6844e7df97262"
+ },
+ {
+  "task": "draw04",
+  "name": "q03.png",
+  "position": 0,
+  "category": "rainbow",
+  "index": 724,
+  "sha256": "6770b97f1f034c230f85b8d71de56c6916da3d37bc261b8d6f10733df2cb12f5"
+ },
+ {
+  "task": "draw04",
+  "name": "q04.png",
+  "position": 0,
+  "category": "stop sign",
+  "index": 191,
+  "sha256": "3dc3beb28cddc695e25fa0f971a020656f90f4b13e5080d92053b5d159d8731c"
+ },
+ {
+  "task": "draw04",
+  "name": "q05.png",
+  "position": 0,
+  "category": "garden hose",
+  "index": 418,
+  "sha256": "6459493866e46ddd0529749b6f7bd2b5358fb436c1eb4f2237f474b5278f344c"
+ },
+ {
+  "task": "draw04",
+  "name": "q06.png",
+  "position": 0,
+  "category": "bee",
+  "index": 461,
+  "sha256": "7fc9b04aec935984bd9a07c2604899d1ca815ae9e4d02be012e06ee905916cef"
+ },
+ {
+  "task": "draw04",
+  "name": "q07.png",
+  "position": 0,
+  "category": "blueberry",
+  "index": 980,
+  "sha256": "1688e005c0915fd8b9119c3a11a6bac40c5f218b587e3183cdbb097ce046fb38"
+ },
+ {
+  "task": "draw04",
+  "name": "q08.png",
+  "position": 0,
+  "category": "stove",
+  "index": 725,
+  "sha256": "29e64f79965e43d7d0843489331d901b58cc5d43c6a27a7a20a298c19c38d2b3"
+ },
+ {
+  "task": "draw04",
+  "name": "q09.png",
+  "position": 0,
+  "category": "hurricane",
+  "index": 849,
+  "sha256": "ad39a85beed74f72cccd91254bca7526e0ab30ac22bf11bd32f8e14bf0d372f0"
+ },
+ {
+  "task": "draw04",
+  "name": "q10.png",
+  "position": 384,
+  "category": "dragon",
+  "index": 634,
+  "sha256": "01d84e839f1d23ccb151c00a5202a2c05c2fbff5118e3fd717608b2e5f0f9def"
+ },
+ {
+  "task": "draw04",
+  "name": "q11.png",
+  "position": 384,
+  "category": "campfire",
+  "index": 301,
+  "sha256": "db741460fa5c8f75effd03148e20856265c6a5f9397d2941b485000051b9fc7f"
+ },
+ {
+  "task": "draw04",
+  "name": "q12.png",
+  "position": 384,
+  "category": "map",
+  "index": 80,
+  "sha256": "6bafefa54f0a4835618333c662b7df5aff5f9bfcce741e72cf32d35859bffe2e"
+ },
+ {
+  "task": "draw04",
+  "name": "q13.png",
+  "position": 384,
+  "category": "rainbow",
+  "index": 510,
+  "sha256": "fd8975fd4ec68cc08dd4857d1bc040497611ec3b1274b8a59e03a9e97cff6e17"
+ },
+ {
+  "task": "draw04",
+  "name": "q14.png",
+  "position": 384,
+  "category": "stop sign",
+  "index": 839,
+  "sha256": "5f26a1ca5fc2b4f76dd694adaa3e1b6d7540eaeec29207ee3c515bb029236644"
+ },
+ {
+  "task": "draw04",
+  "name": "q15.png",
+  "position": 384,
+  "category": "garden hose",
+  "index": 111,
+  "sha256": "248402eeea0e335c367092dff0283e1b9e00568c69b5194f6cbb45cb85852928"
+ },
+ {
+  "task": "draw04",
+  "name": "q16.png",
+  "position": 384,
+  "category": "bee",
+  "index": 160,
+  "sha256": "70e0f65d918b9d9613defb0aa5451126b15832453204a01df7b1c9c11e43e5ad"
+ },
+ {
+  "task": "draw04",
+  "name": "q17.png",
+  "position": 384,
+  "category": "blueberry",
+  "index": 1016,
+  "sha256": "e2506dbf27babdc587b5f77586350f6c7c45dfc809a52fa103c3b0810d54de27"
+ },
+ {
+  "task": "draw04",
+  "name": "q18.png",
+  "position": 384,
+  "category": "stove",
+  "index": 219,
+  "sha256": "7c76b09eb54471f7dc4e66121455db70ed2e155cd61254f2df9daafde8f50f4c"
+ },
+ {
+  "task": "draw04",
+  "name": "q19.png",
+  "position": 384,
+  "category": "hurricane",
+  "index": 685,
+  "sha256": "6f5f609ab2bff96dd9377a22a03ab49a60b0877b46ae86c4e3a60f8328d7764a"
+ },
+ {
+  "task": "draw04",
+  "name": "q20.png",
+  "position": 424,
+  "category": "dragon",
+  "index": 82,
+  "sha256": "95ac43d7d4904a81bc459df83ec66b64f64e0b9c9f97c2f755f52f1ab7e85464"
+ },
+ {
+  "task": "draw04",
+  "name": "q21.png",
+  "position": 424,
+  "category": "campfire",
+  "index": 544,
+  "sha256": "94875b68d2fbe3d9c6f89023766d0bf9286a8aa5cdf82cb11d94e8ec72712b79"
+ },
+ {
+  "task": "draw04",
+  "name": "q22.png",
+  "position": 424,
+  "category": "map",
+  "index": 25,
+  "sha256": "e4e92592cf5d664d09f4073c331bd4e505f51df27e43cfe85481295e944f6281"
+ },
+ {
+  "task": "draw04",
+  "name": "q23.png",
+  "position": 424,
+  "category": "rainbow",
+  "index": 38,
+  "sha256": "c9c2e16f49ef33d6cac52a7dbf44e68ad9edf238617697ccf118164f4580b675"
+ },
+ {
+  "task": "draw04",
+  "name": "q24.png",
+  "position": 424,
+  "category": "stop sign",
+  "index": 265,
+  "sha256": "0aa750903289c374d925337f0dd4a1a3e31467079da6715ef5e94cec09a0f036"
+ },
+ {
+  "task": "draw04",
+  "name": "q25.png",
+  "position": 424,
+  "category": "garden hose",
+  "index": 135,
+  "sha256": "091d0648c9d3e7e17fd81478372132ea81e7f59cc0101f00ab995322765d49c8"
+ },
+ {
+  "task": "draw04",
+  "name": "q26.png",
+  "position": 424,
+  "category": "bee",
+  "index": 600,
+  "sha256": "4ee32676fd507ef907e42af04ae1f8da5628e58a9f8f49d28489cb70a46a358e"
+ },
+ {
+  "task": "draw04",
+  "name": "q27.png",
+  "position": 424,
+  "category": "blueberry",
+  "index": 873,
+  "sha256": "b4f7a5eb413f3a7bea440c98015e2da89abc58132edc47d4546468c1acf352e3"
+ },
+ {
+  "task": "draw04",
+  "name": "q28.png",
+  "position": 424,
+  "category": "stove",
+  "index": 749,
+  "sha256": "9b0d4f7911829c32ad51c29bec3391b205050039009e08bf13b564790d920e55"
+ },
+ {
+  "task": "draw04",
+  "name": "q29.png",
+  "position": 424,
+  "category": "hurricane",
+  "index": 271,
+  "sha256": "60e5eb1e1ab9fbffbaa859e8109f83cc76cc7048c18f1c142e692fb529ff5d14"
+ }
+]

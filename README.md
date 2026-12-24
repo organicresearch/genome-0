@@ -21,6 +21,10 @@ You have every weight and bias of an image classifier, but the code that built i
 
 Genome-0 predicts that missing function. It reads the weights of a small convolutional network (CNN3) and picks **GELU, ReLU, sigmoid or tanh**. It never runs the classifier or sees an image. On ten new CIFAR-100 tasks, it identified the activation in **173 of 200 classifiers**.
 
+## Reproduce the activation studies
+
+The [research package](studies/README.md) contains the G0-C1 matched-task study and G0-N2 normalization replication, including protocols, checkpoint lineage, per-subject predictions and offline checks. The [rebuild guide](studies/REBUILD.md) covers the original archive inputs, fitting and independent validation.
+
 ## Run Genome-0
 
 The [trained model](recovery.safetensors.gz) comes with the repository. These commands use Python 3.12 on macOS or Linux. Once the dependencies are installed, inference runs offline on a CPU.

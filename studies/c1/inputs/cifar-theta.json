@@ -1,0 +1,68 @@
+{
+  "cfg": {
+    "batch": 32,
+    "code": {
+      "p1_cifar_theta.py": "dc92556a4854b6fbc9bb1a32ea0edbd7fa72437738109c507aad7240cecb5f76",
+      "phase1/cnn.py": "0c006f798347e52527c8dd84d8d3c10820ece64f16a3db056599a9f42b7cac6e",
+      "phase1/cnn_theta.py": "e7f2cd3b49c37fd9a59ef6d34aa09c183b622b00e827402c13479b33432179b1",
+      "phase1/encode.py": "0c122aa1433bbdf7133aa1e2ee7a3ab8327a82c712323dfb6846519a1f213d92",
+      "study/theta/uv.lock": "bd6273b662c1c74a516a8be9c786b078e4623de5ea5d44cd4f008622c8446b1d"
+    },
+    "roles": [
+      "dev",
+      "train"
+    ],
+    "source": {
+      "key": "71a838159117041a7694d1d82854a9a5241ec35e8d290e71604c1ba32225a039",
+      "source": {
+        "p1_cifar_features.py": "4fcc6a07304c60094699e84efb13b3f7a2411661a13c416fe8a97637e01e3841",
+        "phase1/cnn.py": "0c006f798347e52527c8dd84d8d3c10820ece64f16a3db056599a9f42b7cac6e",
+        "phase1/zoo_pack.py": "c4b1b9c1fa71670890c4e5c80ce21ce6f4c03d7b89fc11e2b4105dbd35db257d",
+        "uv.lock": "17a630bc62a85d3ca5d2bd0ca88c13c50557df286da57dbc755eb7a5d48d6eb1"
+      },
+      "split": "89658dc1e3e7bdb6209d7aa6898a96bea7934650fd3ee88a1a2ff2b66924072b"
+    }
+  },
+  "encoder": {
+    "lape": "zero",
+    "model": 216198784,
+    "package": "wsl-theta==1.0.2",
+    "parts": {
+      "conditioning": 525312,
+      "mean": 16512,
+      "transformer": 104221824
+    },
+    "precision": "bf16",
+    "revision": "f7e7f518f777035b8cb0dedf835603145c3caedf",
+    "token_size": 256,
+    "used": 104763648,
+    "window": 2048
+  },
+  "key": "7318514f7230a7f38f7873fc051afdce3d98c0ee545c9b0bfcc27ca226b6fd8e",
+  "peak": 2987903488,
+  "records": {
+    "dev": {
+      "sha": "52074b98114b1558e4e91ba93f6e3dae6e32a131e9f2e61f82702e22877a357e",
+      "shape": [
+        4664,
+        1536
+      ],
+      "tokens": 113
+    },
+    "train": {
+      "sha": "f14553c9e3794378f4161e9c6c91043d838b3847d393cef118a3cd88cf4e3187",
+      "shape": [
+        19850,
+        1536
+      ],
+      "tokens": 113
+    }
+  },
+  "time": {
+    "cpu_s": 833.3,
+    "ended": "2026-12-19T03:22:11.261+00:00",
+    "process_peak_mib": 7807.62109375,
+    "started": "2026-12-19T03:06:43.354+00:00",
+    "wall_s": 927.906656009
+  }
+}
