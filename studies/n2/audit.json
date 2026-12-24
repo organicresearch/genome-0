@@ -1,0 +1,26 @@
+{
+ "block_size": 16,
+ "collected": "2026-12-24T06:40:38+00:00",
+ "features": "0e0866d64107fa0fb9ae1dc667a2b6ac0b7a1d74ca3ce1e9cab5cfff8ecfdec0",
+ "initial_verified": true,
+ "key": "16ce944d534a177309b5ebfa7a61561f94d94703b4c732562554db809a58ad47",
+ "rows": 1600,
+ "schedules_recomputed": true,
+ "settings": {
+  "accelerator": "NVIDIA H100 80GB HBM3",
+  "backend": "cuda",
+  "bank": "9203823be086a0105e3877e44ac30a1292020ea923f6895a535aebd732a1624e",
+  "batch": 50,
+  "cudnn": 91002,
+  "np": "2.5.5",
+  "plan": "afe16a16123fc91320b39cdfa8ec0e84310f44bef027678bad65183fa8143f08",
+  "python": "3.12.16",
+  "reader": null,
+  "runner": "142b35a3ac41b6893dd9b1cb41cb3c25d01842824a3d8dad9b8d1b1d93554dfc",
+  "schedule": "6828a15b524e52c999b8928f5dc956631943d3205e5926b695225b2be6d30dbd",
+  "torch": "2.10.0+cu128",
+  "trainer": "adefa0b0900c1122405d6bcb77905bf1f0de244a8a75b048dba92fed89613114"
+ },
+ "starts": 100,
+ "tensor_statistics_recomputed": true
+}

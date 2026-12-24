@@ -1,0 +1,1423 @@
+{
+ "bank": "9203823be086a0105e3877e44ac30a1292020ea923f6895a535aebd732a1624e",
+ "groups": [
+  {
+   "available": 750,
+   "category": 96,
+   "pixels": "b81b6d205db7ba41ede7e416d143cb362af3cad698317584bfdcb20de7cf8d92",
+   "position": 0,
+   "task": "food00"
+  },
+  {
+   "available": 750,
+   "category": 5,
+   "pixels": "3fccf6c8b2fe17394faf6d9ae97517a0b17b8fbc2b62bae700568d9db9ffb707",
+   "position": 1,
+   "task": "food00"
+  },
+  {
+   "available": 750,
+   "category": 80,
+   "pixels": "59d5394f0bad105999137410713a0a75ecc31a9e294893a617ec324bfe08223c",
+   "position": 2,
+   "task": "food00"
+  },
+  {
+   "available": 750,
+   "category": 45,
+   "pixels": "e17b6991367aea99050ed5b34425a81a9e1e3b0d6c9871cdfb6db28472309a9f",
+   "position": 3,
+   "task": "food00"
+  },
+  {
+   "available": 750,
+   "category": 82,
+   "pixels": "b6ef4cd8de4e9f16f16051651970c3a2b31c333b120b09c7f154cc7f062bcf3b",
+   "position": 4,
+   "task": "food00"
+  },
+  {
+   "available": 750,
+   "category": 7,
+   "pixels": "df198584475979c2138dea600e5a9d3bbe1974ae3987c27c3f34b797b5822617",
+   "position": 5,
+   "task": "food00"
+  },
+  {
+   "available": 750,
+   "category": 58,
+   "pixels": "af4505040433e11d8782d181267cb7d9b65656f91661e8661e25e34c49dfe39b",
+   "position": 6,
+   "task": "food00"
+  },
+  {
+   "available": 750,
+   "category": 91,
+   "pixels": "1140a51aa37c1d08dc3b3887eeb811e1dbf2c95bd296458c2421ebf4922e7f02",
+   "position": 7,
+   "task": "food00"
+  },
+  {
+   "available": 749,
+   "category": 47,
+   "pixels": "103e419bff61e3931036860f1899f15460d6d7896d7fd8452e63cbc497595591",
+   "position": 8,
+   "task": "food00"
+  },
+  {
+   "available": 750,
+   "category": 60,
+   "pixels": "3a69acce3fe85d69aa8aecbfb68ff8e57fa557b2d144adcacf7e41a5dfc59a31",
+   "position": 9,
+   "task": "food00"
+  },
+  {
+   "available": 749,
+   "category": 68,
+   "pixels": "8e23a9ca5ae2659ddd6ff419a193722b23bc3781dc584d54c46c9c899297b45b",
+   "position": 0,
+   "task": "food01"
+  },
+  {
+   "available": 750,
+   "category": 94,
+   "pixels": "17850cdb6416705774e000d77ff963ea11170ba474102b5c2413000441263f58",
+   "position": 1,
+   "task": "food01"
+  },
+  {
+   "available": 750,
+   "category": 3,
+   "pixels": "8bba31af9159563338c7cce34e206d1d568c17aa6f632cd8d69d9a9b09ed7911",
+   "position": 2,
+   "task": "food01"
+  },
+  {
+   "available": 750,
+   "category": 28,
+   "pixels": "76b1b8c441f9c28c0c4ddbf56753686aa6b8c2449d5652dbbd52a63a4e146c0b",
+   "position": 3,
+   "task": "food01"
+  },
+  {
+   "available": 750,
+   "category": 49,
+   "pixels": "2cf83a85a3ec0c2775d9a9d2d18f2a292bccb2f14527fa9dd836c07d235f7ba0",
+   "position": 4,
+   "task": "food01"
+  },
+  {
+   "available": 750,
+   "category": 40,
+   "pixels": "d53c37e083b8ad5165bc480913df5b0203c63ba4d72112d46c2149bb5095ca8b",
+   "position": 5,
+   "task": "food01"
+  },
+  {
+   "available": 749,
+   "category": 11,
+   "pixels": "f5bec0be088a498833fbf401239c61172340ce943dbb6bf4e5fc70767c22653d",
+   "position": 6,
+   "task": "food01"
+  },
+  {
+   "available": 750,
+   "category": 100,
+   "pixels": "d82978922a7dd3a4b8bb64aeb57d1d470c4311faa10dbc9cf47ba8ac1d58dbf7",
+   "position": 7,
+   "task": "food01"
+  },
+  {
+   "available": 750,
+   "category": 51,
+   "pixels": "6ab829f040f9f94039eb691042ae633d5ddaddc0af8fdf8f848d006e717c1be0",
+   "position": 8,
+   "task": "food01"
+  },
+  {
+   "available": 750,
+   "category": 99,
+   "pixels": "69e03b06cd179a8ab98d8c3ab9ca49352a91ba05ac131edf370f607324c34810",
+   "position": 9,
+   "task": "food01"
+  },
+  {
+   "available": 749,
+   "category": 53,
+   "pixels": "027647be7f3606fd17cc9f006220c94b42b27487b77f26814b63c140fdbd3cc9",
+   "position": 0,
+   "task": "food02"
+  },
+  {
+   "available": 749,
+   "category": 66,
+   "pixels": "bc7876bdb8342026b144080669eef0dd781261d2cdae96e71fd5662dd395a166",
+   "position": 1,
+   "task": "food02"
+  },
+  {
+   "available": 749,
+   "category": 6,
+   "pixels": "f2fbc64c42c3ae43cfa6a3f40cbb98642e16be3ebc711a76b13fa353fe28faca",
+   "position": 2,
+   "task": "food02"
+  },
+  {
+   "available": 749,
+   "category": 48,
+   "pixels": "d6ff5251a8bea0c52098eba2ddccdc8161d4afa8be38d63f3b5d42dc4b5542e0",
+   "position": 3,
+   "task": "food02"
+  },
+  {
+   "available": 750,
+   "category": 26,
+   "pixels": "f2fb8a35a152adf324b5c53281d6fb958833194f56797dae8c805d5e643a814d",
+   "position": 4,
+   "task": "food02"
+  },
+  {
+   "available": 750,
+   "category": 76,
+   "pixels": "3ca0dc04674c8281f6756feb96e54a18ec4517cd87e923f98564a25ada06dfbe",
+   "position": 5,
+   "task": "food02"
+  },
+  {
+   "available": 749,
+   "category": 20,
+   "pixels": "89d5eac6b2b1055cc33e7a66a5c8cf6cb3a1ef663990a9694f0fe8b02f452a2c",
+   "position": 6,
+   "task": "food02"
+  },
+  {
+   "available": 750,
+   "category": 2,
+   "pixels": "63225315ad0f61fa0fbe48df94f85db18643f633212be51fe2f39c46d3da3e15",
+   "position": 7,
+   "task": "food02"
+  },
+  {
+   "available": 749,
+   "category": 50,
+   "pixels": "346b5a7d177c5961ae96c85058024932449c337c37bcdabed6f0220595803a41",
+   "position": 8,
+   "task": "food02"
+  },
+  {
+   "available": 750,
+   "category": 55,
+   "pixels": "fdf9d620f95a402d4123baf73976fa91a1bc1f261d453f9bca5e3191edeb2f5d",
+   "position": 9,
+   "task": "food02"
+  },
+  {
+   "available": 750,
+   "category": 90,
+   "pixels": "b83f8efb596076c40cdf28faf9e7a8417a7719460819fa174a57e7a7c2b4c0a5",
+   "position": 0,
+   "task": "food03"
+  },
+  {
+   "available": 750,
+   "category": 31,
+   "pixels": "ce2c08a2b1093ee9632e584630e19470332f1ef5099dc3efd82c0438c00dff5c",
+   "position": 1,
+   "task": "food03"
+  },
+  {
+   "available": 750,
+   "category": 88,
+   "pixels": "901f357138babf90b2fdd76386c80387805a0f5c574572140429d65b1814ff60",
+   "position": 2,
+   "task": "food03"
+  },
+  {
+   "available": 750,
+   "category": 98,
+   "pixels": "a28ad8f98e4655b151f18ca0e5c8095d43b1f15e70d74f371910cfb86aa5f6db",
+   "position": 3,
+   "task": "food03"
+  },
+  {
+   "available": 750,
+   "category": 43,
+   "pixels": "cda2a8f094b759741866e4ca84987455ebc235fe6a3820af9112f1d37333102a",
+   "position": 4,
+   "task": "food03"
+  },
+  {
+   "available": 749,
+   "category": 44,
+   "pixels": "608b8df63892772fd82013b62a3ad28ae0db58a0508cf6769be709fd0fd97034",
+   "position": 5,
+   "task": "food03"
+  },
+  {
+   "available": 750,
+   "category": 92,
+   "pixels": "b3d4bc1762a5a51fc4a729700f95d53e3a2b3418d23ce3941fe22e5b83efa2d8",
+   "position": 6,
+   "task": "food03"
+  },
+  {
+   "available": 750,
+   "category": 23,
+   "pixels": "7ec946f1dffc9b02e1ba5c45429dca8486fb5aac23c1c9f8e3d0ffe2708e524f",
+   "position": 7,
+   "task": "food03"
+  },
+  {
+   "available": 750,
+   "category": 63,
+   "pixels": "0cbd06e41dae71835008c6385f56603cbc2ef7022a8744d3b7a5d640c71b9d89",
+   "position": 8,
+   "task": "food03"
+  },
+  {
+   "available": 750,
+   "category": 86,
+   "pixels": "58b5d7a7b55d6d82423df5130dddb7cfdaee3e9292f5d8bc535616afdfd215ad",
+   "position": 9,
+   "task": "food03"
+  },
+  {
+   "available": 748,
+   "category": 30,
+   "pixels": "645f848fdf72ccdbd08bf88c854d4351fdee61597885b47e0625c9e259e09332",
+   "position": 0,
+   "task": "food04"
+  },
+  {
+   "available": 750,
+   "category": 42,
+   "pixels": "f2f0cbe07fcb898a758fe055df883002a1cb8858a29abf97e2e2f780cc90972c",
+   "position": 1,
+   "task": "food04"
+  },
+  {
+   "available": 750,
+   "category": 97,
+   "pixels": "2eb9c90d87c27b0f1910c325dc0f258d7fe1e67c7b9993cf870e0f5ac36b250c",
+   "position": 2,
+   "task": "food04"
+  },
+  {
+   "available": 749,
+   "category": 41,
+   "pixels": "2a23d952f09e405cae7816ecffce0f166022cdf402f3683d6c80ae5c1fba262c",
+   "position": 3,
+   "task": "food04"
+  },
+  {
+   "available": 750,
+   "category": 52,
+   "pixels": "d7aaa4fed70e8b2df9c7db5b81e3fa18a2faf8cb106abc973f1516dd52c6b511",
+   "position": 4,
+   "task": "food04"
+  },
+  {
+   "available": 750,
+   "category": 0,
+   "pixels": "7bb9571a94e5a0593f3e1bbf486627253bcffcbd31497478cc8ddef770c972fd",
+   "position": 5,
+   "task": "food04"
+  },
+  {
+   "available": 749,
+   "category": 39,
+   "pixels": "168b56aa4e4ed2e3a0389d4ed76bacb89c569fb64ae82fc4a7ac8ccb6a5142b7",
+   "position": 6,
+   "task": "food04"
+  },
+  {
+   "available": 750,
+   "category": 71,
+   "pixels": "f143b9ecf20082b3020c2024dc9136b31605f7c42c44b2db182c567319ebedfc",
+   "position": 7,
+   "task": "food04"
+  },
+  {
+   "available": 748,
+   "category": 79,
+   "pixels": "8a515c44482cc9b0c1d4b803ff9b2f5de88e86c4036ce7c63d5f2a4e611d1836",
+   "position": 8,
+   "task": "food04"
+  },
+  {
+   "available": 750,
+   "category": 95,
+   "pixels": "673d57439837fe3113bb3299119f8739785b59883850a1c6cf36081a59df446e",
+   "position": 9,
+   "task": "food04"
+  },
+  {
+   "available": 749,
+   "category": 93,
+   "pixels": "b3bf2909688071fedd9e16d107b446a021c447a12473d1ef074d987db4ca79da",
+   "position": 0,
+   "task": "food05"
+  },
+  {
+   "available": 750,
+   "category": 70,
+   "pixels": "969dedf35c8b4d32873c0f78b224a14dee95581cfb5202bd383b6b568b2b74f0",
+   "position": 1,
+   "task": "food05"
+  },
+  {
+   "available": 750,
+   "category": 18,
+   "pixels": "6734c0b44e9898da6d616cf94964c8ca4c9fca98ce0378e979bf93944dabd732",
+   "position": 2,
+   "task": "food05"
+  },
+  {
+   "available": 750,
+   "category": 81,
+   "pixels": "3498f029fc8a24e1b500e1642f20dcbfcafeed8b1664f89709331fe7e4f3ca3c",
+   "position": 3,
+   "task": "food05"
+  },
+  {
+   "available": 750,
+   "category": 64,
+   "pixels": "db4b7d1b37c7445fc4f343f3380fecda4a475d57349919dbc6818f4a3c74a7c7",
+   "position": 4,
+   "task": "food05"
+  },
+  {
+   "available": 750,
+   "category": 10,
+   "pixels": "180a8ae3dfadcfe7a5fbfccf837e002363271ced793ff6b23ace72ba9e0894ba",
+   "position": 5,
+   "task": "food05"
+  },
+  {
+   "available": 750,
+   "category": 22,
+   "pixels": "0b90dbcd117003113c071d379ae13da0d1127d5228c485866dc24baf6cd0fd41",
+   "position": 6,
+   "task": "food05"
+  },
+  {
+   "available": 750,
+   "category": 62,
+   "pixels": "b06de430ae1f383e3ad0814e8b687bb4dae4e7a2eacdb23edd2758e2d8060cbb",
+   "position": 7,
+   "task": "food05"
+  },
+  {
+   "available": 750,
+   "category": 65,
+   "pixels": "aabb95b4d8680021135844928fad053299e450b9e7e33554f93a72f9ab4a3553",
+   "position": 8,
+   "task": "food05"
+  },
+  {
+   "available": 750,
+   "category": 37,
+   "pixels": "af9bb047c9ffa09536a938c289c9e6f0db20bd6ecf6169fa3a83d3ad22c650ed",
+   "position": 9,
+   "task": "food05"
+  },
+  {
+   "available": 749,
+   "category": 67,
+   "pixels": "64f30d093d2c72fb4a9ca25ad835335dc759dbc1f4e871e7a5c96656af647869",
+   "position": 0,
+   "task": "food06"
+  },
+  {
+   "available": 748,
+   "category": 21,
+   "pixels": "709e87dbd48b4872d8018aa902c2da84c327d1d74d110d99ea2b57dceb6c101d",
+   "position": 1,
+   "task": "food06"
+  },
+  {
+   "available": 750,
+   "category": 16,
+   "pixels": "2093170ddb347599004dcaf1de131a722d65db8494a5d19dc411daea7a851f7c",
+   "position": 2,
+   "task": "food06"
+  },
+  {
+   "available": 749,
+   "category": 29,
+   "pixels": "4e41a97211486bf35499f2339263b2d8f3a6189ad2830eeededd86cbe0b5b41a",
+   "position": 3,
+   "task": "food06"
+  },
+  {
+   "available": 750,
+   "category": 56,
+   "pixels": "5c1d18fe167840e8e50fd898948325ff7e89cff164a09c9edf1a2ca4952fbfac",
+   "position": 4,
+   "task": "food06"
+  },
+  {
+   "available": 750,
+   "category": 27,
+   "pixels": "fe3ba7e4184abdc2f01b340777b1ecef811a398d25d58e900d17a406e4e931c1",
+   "position": 5,
+   "task": "food06"
+  },
+  {
+   "available": 750,
+   "category": 61,
+   "pixels": "fa1793edeaabe38178a60275d4fe45273e9a814e0a378663c6337ee08af2ad07",
+   "position": 6,
+   "task": "food06"
+  },
+  {
+   "available": 750,
+   "category": 72,
+   "pixels": "6a95b8ceab4c16b63009a3de4182f53e806ff8bcedda9fa073e77777a86c2f2f",
+   "position": 7,
+   "task": "food06"
+  },
+  {
+   "available": 750,
+   "category": 78,
+   "pixels": "986d1c696687e80e8bd401958c612519e6fd0e2fef1cf01ab7c014eacffda0aa",
+   "position": 8,
+   "task": "food06"
+  },
+  {
+   "available": 750,
+   "category": 73,
+   "pixels": "7070e491e4adbef195c99bfd15305879c248e0395651b1287b9f6d9c0745b693",
+   "position": 9,
+   "task": "food06"
+  },
+  {
+   "available": 748,
+   "category": 75,
+   "pixels": "bfa8fdf2c2314e2539aa1ea305610a7f6f74cc0f207b561f3b7ea50f758f3ccc",
+   "position": 0,
+   "task": "food07"
+  },
+  {
+   "available": 750,
+   "category": 15,
+   "pixels": "2c13fc1ae456eab0c0bcd3fc2f15df1f5c018a97e23062bdfb9a9998a9175113",
+   "position": 1,
+   "task": "food07"
+  },
+  {
+   "available": 750,
+   "category": 4,
+   "pixels": "016c03febbf2c1289c70aeb8de2b5ee42016d071f9c33e7031e946d07f98ccc5",
+   "position": 2,
+   "task": "food07"
+  },
+  {
+   "available": 750,
+   "category": 35,
+   "pixels": "9496716495c3f8cbd173fe26f85cd56b9c54e9390239e9e446abc77eff1667c4",
+   "position": 3,
+   "task": "food07"
+  },
+  {
+   "available": 750,
+   "category": 54,
+   "pixels": "acce3cbdb49510d439555899cfa4495cb98d0da79ed6ed06e95cb01e6d1f222c",
+   "position": 4,
+   "task": "food07"
+  },
+  {
+   "available": 749,
+   "category": 46,
+   "pixels": "a6d1539b54707318eafbe54eafe5930ba2c0cc2e4a775d8db56533036d23b15b",
+   "position": 5,
+   "task": "food07"
+  },
+  {
+   "available": 749,
+   "category": 32,
+   "pixels": "bbf39cebbbbc0a05594c35a5f56fb1c3e226d03ae094dd678e16cc48ec6a0270",
+   "position": 6,
+   "task": "food07"
+  },
+  {
+   "available": 750,
+   "category": 77,
+   "pixels": "ff489f8e07de8343d17c3fb05e1ded4236373b7b338d13072fc4022f2999ed5e",
+   "position": 7,
+   "task": "food07"
+  },
+  {
+   "available": 749,
+   "category": 19,
+   "pixels": "92dd2a02dd4a67952ba41e7487129ff812bd8ce39ac04bdcab9d299ff46fedd9",
+   "position": 8,
+   "task": "food07"
+  },
+  {
+   "available": 750,
+   "category": 33,
+   "pixels": "664a9e1261f195a6f45e68547a4cb28bb56514b69bd39a9833e39fbc3dd09bbd",
+   "position": 9,
+   "task": "food07"
+  },
+  {
+   "available": 750,
+   "category": 8,
+   "pixels": "fc8ef38b7d6f2b60d526944d42e2e09d2e72dfebb8a05f2eead79ec7d8bb8884",
+   "position": 0,
+   "task": "food08"
+  },
+  {
+   "available": 750,
+   "category": 85,
+   "pixels": "c26a415bf26076cf67ac2cde2a9c8c3304a5aa2ac8055cc9a82be56957aa485f",
+   "position": 1,
+   "task": "food08"
+  },
+  {
+   "available": 750,
+   "category": 17,
+   "pixels": "a7021d338da7e063dc284e56c3dc9a6252d2e3dd27f49d3f9eb99cc835a6eac8",
+   "position": 2,
+   "task": "food08"
+  },
+  {
+   "available": 750,
+   "category": 25,
+   "pixels": "aaf74e5882d1fef71c54e03323d5bc71a801a1800877c30f404c54a0159cbbd6",
+   "position": 3,
+   "task": "food08"
+  },
+  {
+   "available": 750,
+   "category": 69,
+   "pixels": "27e53950c554076e28478d3b9899346b6b72b4116833b6401d1b816ce18aa432",
+   "position": 4,
+   "task": "food08"
+  },
+  {
+   "available": 749,
+   "category": 36,
+   "pixels": "da9234299a894a351981981ce6becd77ef716540419616b08bcb317b64158bb1",
+   "position": 5,
+   "task": "food08"
+  },
+  {
+   "available": 750,
+   "category": 83,
+   "pixels": "5fc6a3ae04f89571c1c6756b6e53d01b92ab7e40966c63f3215f96b6ac682cde",
+   "position": 6,
+   "task": "food08"
+  },
+  {
+   "available": 750,
+   "category": 13,
+   "pixels": "e70239475210af76afe403dcf4f5a8667f297ecb7c849885b266574a4d39a1f8",
+   "position": 7,
+   "task": "food08"
+  },
+  {
+   "available": 748,
+   "category": 59,
+   "pixels": "b19c52c58212218580d2e558aaea4ac3692e1d98c561ffb48fef3b2dbd8b736a",
+   "position": 8,
+   "task": "food08"
+  },
+  {
+   "available": 750,
+   "category": 12,
+   "pixels": "f0c57e909db82d81fbe6051e208b4331c969169edfe66464a7bf7e0e5824fd46",
+   "position": 9,
+   "task": "food08"
+  },
+  {
+   "available": 750,
+   "category": 34,
+   "pixels": "03cb8a161337d5b0ac4559d18a01ecca0e345c383aaa39e57824a56cf1c86654",
+   "position": 0,
+   "task": "food09"
+  },
+  {
+   "available": 750,
+   "category": 74,
+   "pixels": "368016f44119137f573cdc22be711342df3e61ccb34d10f3bcc6512dbb98745d",
+   "position": 1,
+   "task": "food09"
+  },
+  {
+   "available": 750,
+   "category": 87,
+   "pixels": "8501f7b5df1d3eb06d7099069cb88f2690b48f26dbf3e107d02ad874889f41dc",
+   "position": 2,
+   "task": "food09"
+  },
+  {
+   "available": 750,
+   "category": 24,
+   "pixels": "2c122ed98b1aef0b286bfe851dede02d25e561e6c89b55d7642d20e884558478",
+   "position": 3,
+   "task": "food09"
+  },
+  {
+   "available": 750,
+   "category": 84,
+   "pixels": "c80700b1525f3d2400b653c9836f10861867a47e7f8c244cdaa474d05e268c84",
+   "position": 4,
+   "task": "food09"
+  },
+  {
+   "available": 750,
+   "category": 89,
+   "pixels": "f9ac6d9634c87577a7261b47f4cefc1d70f9534f272f813eb338d5f61a63c2ef",
+   "position": 5,
+   "task": "food09"
+  },
+  {
+   "available": 750,
+   "category": 14,
+   "pixels": "a88779e8532c912f85ec8cdd9e62e1892fbf7c492689840a6445fba2e62f0197",
+   "position": 6,
+   "task": "food09"
+  },
+  {
+   "available": 749,
+   "category": 57,
+   "pixels": "74bb15112c036dd2ba5c8e9d54aef8f872e487888a12cb959b61c0ff99b75153",
+   "position": 7,
+   "task": "food09"
+  },
+  {
+   "available": 750,
+   "category": 38,
+   "pixels": "6f76bb8479c6a161e9d08693d6cfeb5332f47cb51778ce074cf35897a630666d",
+   "position": 8,
+   "task": "food09"
+  },
+  {
+   "available": 748,
+   "category": 9,
+   "pixels": "f76620b77fd142df5cf387f6c2ce1fa680842f192cd4feee181256da3f8f6d9f",
+   "position": 9,
+   "task": "food09"
+  },
+  {
+   "available": 613,
+   "category": 635,
+   "pixels": "8ee2da832b8ca1494a646649553495b3a81abda35c80624ec8d245bea348bf51",
+   "position": 0,
+   "task": "hasy00"
+  },
+  {
+   "available": 1098,
+   "category": 530,
+   "pixels": "980ede7bad9fb8ee6cc179406c0ea0ab52d1d20bd5940488e118bf383a01abc1",
+   "position": 1,
+   "task": "hasy00"
+  },
+  {
+   "available": 1385,
+   "category": 194,
+   "pixels": "a0fc684f9a7f74e120cc655cb983e09324222fb682e03c2784d8f57a5440f13b",
+   "position": 2,
+   "task": "hasy00"
+  },
+  {
+   "available": 887,
+   "category": 267,
+   "pixels": "de39c3d0b30292f56adf012bff52015ff9cc417174ccee81210f9c3df2bd2fa5",
+   "position": 3,
+   "task": "hasy00"
+  },
+  {
+   "available": 453,
+   "category": 650,
+   "pixels": "cf2fb5d40feb869e67f2e8c7c94cb070c28a11f19088db57eedad4120308d609",
+   "position": 4,
+   "task": "hasy00"
+  },
+  {
+   "available": 617,
+   "category": 150,
+   "pixels": "528198f6b2f23af9163128ac18a644a17de02a7f9a1df07817894c2d66acdf64",
+   "position": 5,
+   "task": "hasy00"
+  },
+  {
+   "available": 1235,
+   "category": 767,
+   "pixels": "e2ecb4df8d77d40405e0b3dcd3ddf6a9317a55dd9dfcb882e44496df1a3db862",
+   "position": 6,
+   "task": "hasy00"
+  },
+  {
+   "available": 667,
+   "category": 756,
+   "pixels": "2368209b39e8e506e4ae1902d1c5ef9ceaec116e6b9fd8dee5c8fb675799095f",
+   "position": 7,
+   "task": "hasy00"
+  },
+  {
+   "available": 441,
+   "category": 163,
+   "pixels": "5503903cb589c4fa8529fd4c7e494ecddc109eb5b78701f655273d87642a21f1",
+   "position": 8,
+   "task": "hasy00"
+  },
+  {
+   "available": 687,
+   "category": 174,
+   "pixels": "864b8abefeda165eea16d38b4320e266c222be4e74ce46ea820d1a4d5cc47ae4",
+   "position": 9,
+   "task": "hasy00"
+  },
+  {
+   "available": 875,
+   "category": 268,
+   "pixels": "3f8e050a5b352f14d7d16f1cfcfb5be70b08d73730f5923ea0cbdea3d8b874f8",
+   "position": 0,
+   "task": "hasy01"
+  },
+  {
+   "available": 669,
+   "category": 1102,
+   "pixels": "76d172dda4b9111293fbf189664ff8c4e65d23cdc039feb9c370a209e2cc3c41",
+   "position": 1,
+   "task": "hasy01"
+  },
+  {
+   "available": 923,
+   "category": 511,
+   "pixels": "4e031de0362f6f58e17144038621c4eea9915c552aa5362ce45b3b7bc92dca00",
+   "position": 2,
+   "task": "hasy01"
+  },
+  {
+   "available": 727,
+   "category": 881,
+   "pixels": "4f37ed7e0ecc8a03a6380e6d33bfb3e3f8443a1be5aedd258a9650b6a29f9150",
+   "position": 3,
+   "task": "hasy01"
+  },
+  {
+   "available": 2175,
+   "category": 968,
+   "pixels": "3a4662b85ae07e8d5506a8037868e19b857b53eef4f2e7983c103315b5955d1d",
+   "position": 4,
+   "task": "hasy01"
+  },
+  {
+   "available": 1067,
+   "category": 266,
+   "pixels": "8eebd59f7a0398bcf5fe934aebec5f35bae240667787feb67d2f936cdefe024f",
+   "position": 5,
+   "task": "hasy01"
+  },
+  {
+   "available": 866,
+   "category": 186,
+   "pixels": "6b56ad1f5b78f88cdb27054b2e7d97de32b396a6317429fe83f29095a01e61dc",
+   "position": 6,
+   "task": "hasy01"
+  },
+  {
+   "available": 948,
+   "category": 1045,
+   "pixels": "9ee06be049011408aab407320ac32e55574f6b679694735c861087c070abc957",
+   "position": 7,
+   "task": "hasy01"
+  },
+  {
+   "available": 1527,
+   "category": 698,
+   "pixels": "63eba24c69124df9cc4639ef3dda4bd61e9bec930f2920fc4d590d2c17d90f27",
+   "position": 8,
+   "task": "hasy01"
+  },
+  {
+   "available": 1759,
+   "category": 753,
+   "pixels": "445ebf1befb734a72e59dda59e6aefe7442c69463a22ddad5b06acf9003668ef",
+   "position": 9,
+   "task": "hasy01"
+  },
+  {
+   "available": 1533,
+   "category": 81,
+   "pixels": "f4a555fcc8a039b2b567f4fef7ee927651cffcd3898b930c1cd3e19c721fb4ae",
+   "position": 0,
+   "task": "hasy02"
+  },
+  {
+   "available": 505,
+   "category": 770,
+   "pixels": "80a2ceded47d9849e597e5fcc83891baf80e6a0bcb5e1b0b0958ee5192260944",
+   "position": 1,
+   "task": "hasy02"
+  },
+  {
+   "available": 1522,
+   "category": 176,
+   "pixels": "a9240256ced7a47460059b489df38e717953427781f7097ca0d6a36705217e4c",
+   "position": 2,
+   "task": "hasy02"
+  },
+  {
+   "available": 1509,
+   "category": 513,
+   "pixels": "250c54910978a07c4b9be6f068574a462be6a6575d2cc0e08a208843d4ee7a70",
+   "position": 3,
+   "task": "hasy02"
+  },
+  {
+   "available": 880,
+   "category": 622,
+   "pixels": "989c4098aae094e55cd6baf037ea513dd907a481541f2b85a9a15940fd07218d",
+   "position": 4,
+   "task": "hasy02"
+  },
+  {
+   "available": 2516,
+   "category": 603,
+   "pixels": "e6e5fceb96e4904d658b83b09c766cefdeb844ff130b1548311f64037cdca891",
+   "position": 5,
+   "task": "hasy02"
+  },
+  {
+   "available": 631,
+   "category": 180,
+   "pixels": "d5b488c036b9d55e0d0cbd01450e56e3f3ddf01bc16d508377484e5b3dc071da",
+   "position": 6,
+   "task": "hasy02"
+  },
+  {
+   "available": 624,
+   "category": 778,
+   "pixels": "9844a69909a9ca7dfb42da2b4212917f1b968150f39e9352d1311daa9d60c1bd",
+   "position": 7,
+   "task": "hasy02"
+  },
+  {
+   "available": 2008,
+   "category": 618,
+   "pixels": "42b1be327bfc6995e5598cc3bf06ffcd090b9a66fbb3d9eb3e300d01ec9ed20d",
+   "position": 8,
+   "task": "hasy02"
+  },
+  {
+   "available": 514,
+   "category": 528,
+   "pixels": "31b8ff7faa6675eb8957bf0519bff8143d7abba56fb3f77fe781e922cbc00c49",
+   "position": 9,
+   "task": "hasy02"
+  },
+  {
+   "available": 902,
+   "category": 918,
+   "pixels": "23a7816a1bb29b34a2f2006a2fb7220d0c9190690526b541c780f2799c8aff2e",
+   "position": 0,
+   "task": "hasy03"
+  },
+  {
+   "available": 3513,
+   "category": 183,
+   "pixels": "ddcaaedce3b3d016f9cf58c51d1312e9e4bbb07446540d5be80bc236c1bb9629",
+   "position": 1,
+   "task": "hasy03"
+  },
+  {
+   "available": 2567,
+   "category": 166,
+   "pixels": "e6f43767ea65f65f50bff0e04af842013de59d4a016d72e0fcf67439bc82df5b",
+   "position": 2,
+   "task": "hasy03"
+  },
+  {
+   "available": 544,
+   "category": 157,
+   "pixels": "79835669191a86e428ee9bcb1a67698c5b055aa3c8fa3f5ef04d69df63885a57",
+   "position": 3,
+   "task": "hasy03"
+  },
+  {
+   "available": 799,
+   "category": 168,
+   "pixels": "81512e474ac0cf44ff4052e95ea58e5ce0a58760175be58ebe19559ef393ac52",
+   "position": 4,
+   "task": "hasy03"
+  },
+  {
+   "available": 1337,
+   "category": 512,
+   "pixels": "376812ace7583475123a5886d1f9f628d26b9b2e49249ad1d0685f022a5f3672",
+   "position": 5,
+   "task": "hasy03"
+  },
+  {
+   "available": 486,
+   "category": 534,
+   "pixels": "64a51e971ca22cbec57d668787c2e0480a2e421d06ad3ad9d035c0a4069976fd",
+   "position": 6,
+   "task": "hasy03"
+  },
+  {
+   "available": 523,
+   "category": 609,
+   "pixels": "b266d921ce879bbaf7567d03dbd3f5934bacc16446a0ed46032e6a009000d6e9",
+   "position": 7,
+   "task": "hasy03"
+  },
+  {
+   "available": 1136,
+   "category": 257,
+   "pixels": "e678c34048022ae7313cfa845e264450f5385eba6919e7429e1c2cf83bc8d215",
+   "position": 8,
+   "task": "hasy03"
+  },
+  {
+   "available": 686,
+   "category": 154,
+   "pixels": "6e82d7c69476affc65eb5f444a23b988a21c996d46be519815e8c82e147281a2",
+   "position": 9,
+   "task": "hasy03"
+  },
+  {
+   "available": 1140,
+   "category": 117,
+   "pixels": "b561aaf7bc62ba4dd3858cac63fde54f79c2f7fb35d2c2c2129ae6e365e4bdd7",
+   "position": 0,
+   "task": "hasy04"
+  },
+  {
+   "available": 641,
+   "category": 716,
+   "pixels": "89f8f677dcafee5255926b51ae4718c33180cbc2bb8b4fb7cdd6dd4b98fe7bba",
+   "position": 1,
+   "task": "hasy04"
+  },
+  {
+   "available": 978,
+   "category": 960,
+   "pixels": "1714c03601b016091134b88454c2e30eeccfb87bf04d9e1d06006eeba0c933aa",
+   "position": 2,
+   "task": "hasy04"
+  },
+  {
+   "available": 741,
+   "category": 158,
+   "pixels": "0debda5ec9232b260f1bd2d50c852f6665aab9b5054309aa2b7c0551acb18737",
+   "position": 3,
+   "task": "hasy04"
+  },
+  {
+   "available": 785,
+   "category": 958,
+   "pixels": "1af232ad7c523433844d264af893e3a0b36039d42bbc44b7f3745ffb39b7e3aa",
+   "position": 4,
+   "task": "hasy04"
+  },
+  {
+   "available": 861,
+   "category": 533,
+   "pixels": "0e3adfdb7607bf8cf750a8b92a2aa1e6dfbc31ba8770b559f38d2db2febd5fef",
+   "position": 5,
+   "task": "hasy04"
+  },
+  {
+   "available": 424,
+   "category": 171,
+   "pixels": "fd65f340fb2df0418f509025e44cfea3e48889396ed1b061fd569bc532586bd7",
+   "position": 6,
+   "task": "hasy04"
+  },
+  {
+   "available": 804,
+   "category": 1086,
+   "pixels": "b721644af505f9753b08944578eaf08a835caab3cb507ecba87e78712aa614cc",
+   "position": 7,
+   "task": "hasy04"
+  },
+  {
+   "available": 1076,
+   "category": 520,
+   "pixels": "4538d1ed2da4adf0cfba9c9b35c0ec56351ca02349290a986a15a7c4036bd1fe",
+   "position": 8,
+   "task": "hasy04"
+  },
+  {
+   "available": 1054,
+   "category": 185,
+   "pixels": "d35c18c9d6a1f20607a64d2e719cbb8805e33383e5dda06579a11e676f7a3d9a",
+   "position": 9,
+   "task": "hasy04"
+  },
+  {
+   "available": 562,
+   "category": 178,
+   "pixels": "ca62af3b46a62ca050e583c7d374a685fb434cb6a8b57a2f3572c44b54e44684",
+   "position": 0,
+   "task": "hasy05"
+  },
+  {
+   "available": 872,
+   "category": 153,
+   "pixels": "bf4828a575b882cd64c9514d38319a2c4e1d44d5ac0ca1a60681021f715f3eea",
+   "position": 1,
+   "task": "hasy05"
+  },
+  {
+   "available": 1452,
+   "category": 536,
+   "pixels": "6122f00080d44317bf44076ff19aba5390e090d31f42d2baed0e6a374c835db1",
+   "position": 2,
+   "task": "hasy05"
+  },
+  {
+   "available": 2139,
+   "category": 882,
+   "pixels": "f2deed2f627a9ddac5cec67857540311e2b05fee55660f4df23557f0e314cd94",
+   "position": 3,
+   "task": "hasy05"
+  },
+  {
+   "available": 2378,
+   "category": 1066,
+   "pixels": "88e3b17555d631657ab510e27ff5300fc1663e1ff126355d786c1801929efab4",
+   "position": 4,
+   "task": "hasy05"
+  },
+  {
+   "available": 1186,
+   "category": 582,
+   "pixels": "0307b79ba8879a9ae34cd9135f8e21d554c6b1706b5b4a4f378381806128172b",
+   "position": 5,
+   "task": "hasy05"
+  },
+  {
+   "available": 772,
+   "category": 189,
+   "pixels": "10a4cf53a41e5a904bacb997e810db2b587286df51fe88221d62e0a3a69c091b",
+   "position": 6,
+   "task": "hasy05"
+  },
+  {
+   "available": 692,
+   "category": 169,
+   "pixels": "4ab51b2609ccc78f23077c3012c9bb4928758ec42369feaa23bb717613609fab",
+   "position": 7,
+   "task": "hasy05"
+  },
+  {
+   "available": 461,
+   "category": 974,
+   "pixels": "2e262607fd3f5e3fbcbcbfdf82560bb50751c34fad1919330b7704f895b877a6",
+   "position": 8,
+   "task": "hasy05"
+  },
+  {
+   "available": 762,
+   "category": 912,
+   "pixels": "6541f3827b596a8294ff1a3ebe93d1e4fdb04c656de0a6219b62d959529a94d7",
+   "position": 9,
+   "task": "hasy05"
+  },
+  {
+   "available": 950,
+   "category": 950,
+   "pixels": "fd4cc312e1ee29f28ac7d1dbf447ad2bbbaaca0aac6fe4ec679604485d0af890",
+   "position": 0,
+   "task": "hasy06"
+  },
+  {
+   "available": 763,
+   "category": 943,
+   "pixels": "adfb5a8e2331354fd6a3a1efce54cfafcfce71d1208ebc68250589ccb7223167",
+   "position": 1,
+   "task": "hasy06"
+  },
+  {
+   "available": 1399,
+   "category": 193,
+   "pixels": "5d3c6351676527842eff6ae24794601f7e45e2242c9bad22ac53296ef2cd5ce0",
+   "position": 2,
+   "task": "hasy06"
+  },
+  {
+   "available": 1065,
+   "category": 59,
+   "pixels": "48f712df28c76269a3ba03eff2ca5094f25b5c2e580300b7b4d4897c9077e248",
+   "position": 3,
+   "task": "hasy06"
+  },
+  {
+   "available": 651,
+   "category": 155,
+   "pixels": "b73bf25bd28c3166c99a1e0932267e07b46b2026bfc85d62172aa9cb3c350a9f",
+   "position": 4,
+   "task": "hasy06"
+  },
+  {
+   "available": 1910,
+   "category": 116,
+   "pixels": "9da95d0185873ba3121c8e5a587b9a76834aedd99a0ee3cb2109b33002dcc900",
+   "position": 5,
+   "task": "hasy06"
+  },
+  {
+   "available": 996,
+   "category": 162,
+   "pixels": "379e589d27f4fed6e8c74387a5a273d7a05f184eb5365a1ae1391e9f86082a88",
+   "position": 6,
+   "task": "hasy06"
+  },
+  {
+   "available": 3399,
+   "category": 88,
+   "pixels": "ca74b4f735d0333f3c2615e507400064d86a57fd209216906b7f2b4c540d3f4a",
+   "position": 7,
+   "task": "hasy06"
+  },
+  {
+   "available": 549,
+   "category": 827,
+   "pixels": "51ea21d91281693805495f6ea78b7092676f22c2469d7fdc0adcc3e2bef024ea",
+   "position": 8,
+   "task": "hasy06"
+  },
+  {
+   "available": 929,
+   "category": 177,
+   "pixels": "2e9dd98b77e38664361fc4afa84b0226fa80cfed9feab1f167213aee8fa079fc",
+   "position": 9,
+   "task": "hasy06"
+  },
+  {
+   "available": 1286,
+   "category": 265,
+   "pixels": "09c862ee1287c696f213b0e81cd9dc9cfd9fcab536334cd282df551e9dc37f9f",
+   "position": 0,
+   "task": "hasy07"
+  },
+  {
+   "available": 867,
+   "category": 1007,
+   "pixels": "43fd4284aa4d08ec32fda0b083328a26e9a59855b3ab0b5e8a34839aee43f056",
+   "position": 1,
+   "task": "hasy07"
+  },
+  {
+   "available": 1147,
+   "category": 164,
+   "pixels": "8c1df81bcb0fa5c8a9abcc2e43190e020aed01bf150c0eb639da834b5c7f8342",
+   "position": 2,
+   "task": "hasy07"
+  },
+  {
+   "available": 489,
+   "category": 884,
+   "pixels": "59466da76f71f522133e879c3a0844f195d780836c32bf7c170e087dcaa4930b",
+   "position": 3,
+   "task": "hasy07"
+  },
+  {
+   "available": 532,
+   "category": 922,
+   "pixels": "fd2fe6294b9e11ebc924d94c095556aa4e4706f0a30d490fe9f00877733f42f9",
+   "position": 4,
+   "task": "hasy07"
+  },
+  {
+   "available": 2041,
+   "category": 601,
+   "pixels": "82c7ead7a2133e0bd856aa5d4776a8ccaa108eb575c38aca727d37f20287fd0e",
+   "position": 5,
+   "task": "hasy07"
+  },
+  {
+   "available": 1246,
+   "category": 151,
+   "pixels": "ef455ac304a225ac9ca8aa9ac1d61a8ea610942ae711790fd86d70e23f77c0de",
+   "position": 6,
+   "task": "hasy07"
+  },
+  {
+   "available": 2296,
+   "category": 888,
+   "pixels": "3da21257a0ba1e0809ca530f308500ad5c1dff23de04ac1232c108be4bafb147",
+   "position": 7,
+   "task": "hasy07"
+  },
+  {
+   "available": 519,
+   "category": 887,
+   "pixels": "5ba25d08c7066a18b770840826c70ca8b473ba8a1f08535862b569d9dfb0725b",
+   "position": 8,
+   "task": "hasy07"
+  },
+  {
+   "available": 569,
+   "category": 743,
+   "pixels": "aa25a5aac88eb61f401b21daa361dbec518d3509fbe45064200da4d9b8743722",
+   "position": 9,
+   "task": "hasy07"
+  },
+  {
+   "available": 1528,
+   "category": 524,
+   "pixels": "a12a780d131bd0e99209b438297eaf180b56e35669d4c7114ad7391bbb88ed45",
+   "position": 0,
+   "task": "hasy08"
+  },
+  {
+   "available": 448,
+   "category": 179,
+   "pixels": "9e3b52678f83c80d571cee6426960dc7b1c6c435d837412afead30b92fbd1937",
+   "position": 1,
+   "task": "hasy08"
+  },
+  {
+   "available": 914,
+   "category": 768,
+   "pixels": "2022b5e52d2cf4263763ccb960119374b32755399fd63b1eb24a7ca8f7aa7d6f",
+   "position": 2,
+   "task": "hasy08"
+  },
+  {
+   "available": 773,
+   "category": 923,
+   "pixels": "7645bc56a01d7d93588a1a5a0df5db3527c10dd12873ad348cacc084999eff31",
+   "position": 3,
+   "task": "hasy08"
+  },
+  {
+   "available": 1306,
+   "category": 889,
+   "pixels": "d140db5cc3b9f9c9b62edb90cf08b7a13fdb09669a5e67b173eb9d04ba66cbc3",
+   "position": 4,
+   "task": "hasy08"
+  },
+  {
+   "available": 996,
+   "category": 152,
+   "pixels": "b7c84b24ee2a2cff706d819395e23e74ed818e7702621093f002d6d592ea7530",
+   "position": 5,
+   "task": "hasy08"
+  },
+  {
+   "available": 743,
+   "category": 1004,
+   "pixels": "c669692efde6abe2b2352e39fde0118f2dd992fdbe58cfc3928a1956f777ef36",
+   "position": 6,
+   "task": "hasy08"
+  },
+  {
+   "available": 1112,
+   "category": 574,
+   "pixels": "947f6bbdd17d55cceff1c90eff4d9b96835f43ce62c82626dc2c14194b651091",
+   "position": 7,
+   "task": "hasy08"
+  },
+  {
+   "available": 1037,
+   "category": 615,
+   "pixels": "25b900e4fdcd4283a9a2ce07f10f8ec213a4ff5890547706e2a47950cee4bf8f",
+   "position": 8,
+   "task": "hasy08"
+  },
+  {
+   "available": 773,
+   "category": 713,
+   "pixels": "f885604dd5864c4a054b77e5070aa984171196ac5494b9f9f511f51062d836f2",
+   "position": 9,
+   "task": "hasy08"
+  },
+  {
+   "available": 1016,
+   "category": 1062,
+   "pixels": "029633319c0a918507ccfa708523b1bffb1a3bb5169a11be2e6de425922039b6",
+   "position": 0,
+   "task": "hasy09"
+  },
+  {
+   "available": 903,
+   "category": 886,
+   "pixels": "943c620e3daec3165120bc1e42b56e16e907277b69d478993abb48b7974375c5",
+   "position": 1,
+   "task": "hasy09"
+  },
+  {
+   "available": 980,
+   "category": 537,
+   "pixels": "8c20bec3756aaa26e7f91022653bc4ad1672b696473335ad8b6facf219391996",
+   "position": 2,
+   "task": "hasy09"
+  },
+  {
+   "available": 1576,
+   "category": 191,
+   "pixels": "2c98665ef4a97c038d12385840a30eb77c80eecf033946169d5f0f37ca3dd672",
+   "position": 3,
+   "task": "hasy09"
+  },
+  {
+   "available": 607,
+   "category": 175,
+   "pixels": "a089cfa78835deded6027e47d45939b9ba52995094ef4a8fcd5075a909092bfb",
+   "position": 4,
+   "task": "hasy09"
+  },
+  {
+   "available": 1402,
+   "category": 891,
+   "pixels": "2ca4a8403a939b0e5533dfa70a9a6bbf7ed19e8a52c751a6ed0301cbe52216df",
+   "position": 5,
+   "task": "hasy09"
+  },
+  {
+   "available": 461,
+   "category": 156,
+   "pixels": "8e06550fe5b6844afc3bd9096ed92547e6734dfcae0ea612efaf79100c590814",
+   "position": 6,
+   "task": "hasy09"
+  },
+  {
+   "available": 2413,
+   "category": 182,
+   "pixels": "417034d5f1b17107688b79077802153c6f7d7f42037a3e99551581bb71c2fe39",
+   "position": 7,
+   "task": "hasy09"
+  },
+  {
+   "available": 557,
+   "category": 514,
+   "pixels": "5b45c8bcc550d06b5da7d9a56cfb31dcb9043d6b9c5fee0374275495efdef131",
+   "position": 8,
+   "task": "hasy09"
+  },
+  {
+   "available": 2601,
+   "category": 82,
+   "pixels": "4dad3b9d87ae30e0ea17d39b33c0636cbe383dca076055a29dc53c6a8bd0e45f",
+   "position": 9,
+   "task": "hasy09"
+  }
+ ],
+ "inputs": {
+  "food": {
+   "eligible": 101,
+   "excluded": {
+    "repeated": 34
+   },
+   "n": 75750
+  },
+  "hasy": {
+   "eligible": 110,
+   "excluded": {
+    "repeated": 1790
+   },
+   "n": 168233
+  }
+ },
+ "membership": "65559d1e6e9a637c09552c6f70b266b2f4d6176843e083a4692739148fc4d499",
+ "prior": "a1fec0d312e92f3cb4191f509476abcc41a6d381593e684e0eff3e44a02ed477"
+}
